@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.115",
+      "firmware_version": "2.0.0.115",
+      "filesystem_version": "2.0.0.115",
+      "date": "2026-11-28T23:46:54+00:00",
+      "title": "Napięcie zasilania emulatora TF-Bus",
+      "changes": [
+        "Dodano ustawienia emulatora z edytowalnym napięciem domyślnym 23,9 V i raportowanie PowerSupplyVoltage do CLU."
+      ]
+    },
+    {
       "version": "2.0.0.114",
       "firmware_version": "2.0.0.114",
       "filesystem_version": "2.0.0.114",
