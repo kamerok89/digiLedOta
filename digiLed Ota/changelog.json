@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.134",
+      "firmware_version": "2.0.0.134",
+      "filesystem_version": "2.0.0.134",
+      "date": "2026-11-29T12:59:44+00:00",
+      "title": "Kolory kanałów TF-BUS w obu motywach",
+      "changes": [
+        "Kanał biały TF-BUS ma białą górną krawędź w ciemnym motywie. W jasnym motywie całe kafelki kanałów mają odpowiednie kolory R, G, B i W."
+      ]
+    },
+    {
       "version": "2.0.0.133",
       "firmware_version": "2.0.0.133",
       "filesystem_version": "2.0.0.133",

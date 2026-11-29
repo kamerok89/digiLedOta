@@ -1,43 +1,43 @@
 {
   "product": "digiled-xiao-esp32s3",
   "channel": "stable",
-  "version": "2.0.0.133",
+  "version": "2.0.0.134",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_4m_config_16mb",
-  "firmware_version": "2.0.0.133",
-  "filesystem_version": "2.0.0.133",
-  "notes": "Czytelna kolorystyka synchronizacji czasu",
+  "firmware_version": "2.0.0.134",
+  "filesystem_version": "2.0.0.134",
+  "notes": "Kolory kanałów TF-BUS w obu motywach",
   "changes": [
-    "Dopasowano jasny panel NTP do kolorystyki integracji i poprawiono widoczność strzałek wyboru strefy czasowej oraz ustawień zaawansowanych."
+    "Kanał biały TF-BUS ma białą górną krawędź w ciemnym motywie. W jasnym motywie całe kafelki kanałów mają odpowiednie kolory R, G, B i W."
   ],
   "firmware": {
-    "version": "2.0.0.133",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.133.bin",
+    "version": "2.0.0.134",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.134.bin",
     "size": 1998000,
-    "md5": "525FE8E2E6311E02A5828C496567B489",
-    "sha256": "DB87C61CE8D430F73896A0AF06D1884CC41935C9B841D34F72DC3667CAA9ECB7"
+    "md5": "B5053B564A1361CC2C6D065A77774378",
+    "sha256": "246FF65D66207EAFE84A29236D1C6ACA757AF770A6EE6C95C4342FFDABA77B18"
   },
   "littlefs": {
-    "version": "2.0.0.133",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.133.bin",
+    "version": "2.0.0.134",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.134.bin",
     "size": 7340032,
-    "md5": "651473EAFE0EDA04BD490BDACB7A6D53",
-    "sha256": "E540588CA2F1C324C463E9ED3C0CB36D9DC8AB67AD1A72619C6EF619515F3CF7"
+    "md5": "626E5334D7D9D8ED8FB32B160DB71790",
+    "sha256": "F1A0D02EB1E1936FBE77BE0BFEBCA1BFCA836CCC49D8BB67257A141810D380EB"
   },
   "filesystem": {
-    "version": "2.0.0.133",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.133.bin",
+    "version": "2.0.0.134",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.134.bin",
     "size": 7340032,
-    "md5": "651473EAFE0EDA04BD490BDACB7A6D53",
-    "sha256": "E540588CA2F1C324C463E9ED3C0CB36D9DC8AB67AD1A72619C6EF619515F3CF7"
+    "md5": "626E5334D7D9D8ED8FB32B160DB71790",
+    "sha256": "F1A0D02EB1E1936FBE77BE0BFEBCA1BFCA836CCC49D8BB67257A141810D380EB"
   },
   "dgu": {
-    "version": "2.0.0.133",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.133.dgu",
+    "version": "2.0.0.134",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.134.dgu",
     "size": 9338489,
-    "md5": "F653291C207DBFE1758BF516CA2EAD17",
-    "sha256": "C629079DD45314C09113A5DEE689EEEDB0F3B3BC713CEE9ED3C91D723B52AC42"
+    "md5": "406FDE9D6FA0B3A2B4026B988E0ED2C0",
+    "sha256": "B36DD344912C562067C73C3782534E1150DC962E964397BE74A123A330823049"
   },
-  "build_time": "2026-11-29T12:30:52+00:00",
+  "build_time": "2026-11-29T12:59:44+00:00",
   "changelog_url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/changelog.json"
 }
