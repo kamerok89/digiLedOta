@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.118",
+      "firmware_version": "2.0.0.118",
+      "filesystem_version": "2.0.0.118",
+      "date": "2026-11-29T00:56:19+00:00",
+      "title": "Poprawiony wygląd błędów TF-Bus",
+      "changes": [
+        "Zmieniono ikonę statusu TF-Bus na U+F0B9. Poprawiono układ panelu przy błędzie zapisu numeru seryjnego i dodano czytelny komunikat o wymaganym resecie fabrycznym przy adresie przypisanym przez CLU."
+      ]
+    },
+    {
       "version": "2.0.0.117",
       "firmware_version": "2.0.0.117",
       "filesystem_version": "2.0.0.117",
