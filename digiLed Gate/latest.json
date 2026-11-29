@@ -1,33 +1,33 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.424",
+  "version": "0.1.425",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_littlefs_16mb",
-  "notes": "Przywracanie początkowych wartości CLU bez przełączania scen po restarcie Gate.",
+  "notes": "Profil RS232 Controller do przechwytywania komend z CLU.",
   "changes": [
-    "Rozpoznawanie początkowej sekwencji konfiguracji R/G/B/W z CLU: odtworzenie wartości bez nadawania na radio i bez wykonywania HTTP.",
-    "Kolejne komendy, także identyczne przełączenia scen, działają normalnie. Ochrona po starcie i ponownym zgłoszeniu modułu, bez czasowej blokady sterowania."
+    "Dodano profil digiLed Gate RS232 Controller (0x2B, fwType 2, fwApi 1).",
+    "Terminal pokazuje odebrane ramki HEX i ASCII bez wykonywania komend i bez routingu HTTP/radio."
   ],
   "firmware": {
-    "version": "0.1.424",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.424.bin",
-    "size": 1322704,
-    "md5": "999f86feee5a916f2a8d65f57969faeb",
-    "sha256": "b24d2f978bbc11705b181d74ed2b8127a03ea10434fd9b5651c1f4919cc343d8"
+    "version": "0.1.425",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.425.bin",
+    "size": 1323824,
+    "md5": "ea4c271b4f58d8494346cc600534dd1d",
+    "sha256": "30e9cb7d9a0d347e17dab49cb9d1d3b82b59e15b4520a4aee2a5dcc9dda3156b"
   },
   "littlefs": {
-    "version": "0.1.424",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.424.bin",
+    "version": "0.1.425",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.425.bin",
     "size": 12582912,
-    "md5": "fdd89fef86157b9c4980a3251db0458e",
-    "sha256": "2da27b2086e1c3dcb11a44ca9a4b3b5e0d183fdece04922725dd08fe8bdfbe13"
+    "md5": "338bedda5ebbdb92f48cb49306cdb0c5",
+    "sha256": "58c19f8da2f5761e53e715c2919dda0c72bdea5c14afc138f0c10dd8cd1e8a2c"
   },
   "dgu": {
-    "version": "0.1.424",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.424.dgu",
-    "size": 13906059,
-    "md5": "bb251756bca83a9013637fab9a7eb210",
-    "sha256": "5699da3a01345b710750385401ab10743b912bcb8e687ae26d2769ec13e560bc"
+    "version": "0.1.425",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.425.dgu",
+    "size": 13907179,
+    "md5": "5ad8ed5cd6d5c604a97676d4c5cf8dee",
+    "sha256": "44f3df7a695614170d372affaf96eac87f5464771d53cda673307e8351fd340c"
   }
 }
