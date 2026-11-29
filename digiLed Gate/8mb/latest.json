@@ -1,33 +1,33 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.415",
+  "version": "0.1.416",
   "hardware": "SEEED_XIAO_ESP32S3_8MB",
   "partition_scheme": "ota_littlefs_8mb",
-  "notes": "Odpowiedź pollingu zgodna z LED RGBW DIN i dokładniejszy status komunikacji CLU.",
+  "notes": "Szybkie zwalnianie RS485 dla współpracy Gate i Neo na TF-BUS.",
   "changes": [
-    "Zastąpiono dawną odpowiedź dimmera na polling formatem LED RGBW DIN jak w Neo: symulowane napięcie 23,90 V i cztery bieżące kanały RGBW.",
-    "Portal rozpoznaje świeży kontakt F0/F9 niezależnie od licznika poll. Rozróżnia konfigurację bez pollingu od braku świeżej komunikacji; licznik poll nadal zlicza wyłącznie zapytania 0x04."
+    "Usunięto dodatkowe przetrzymywanie nadajnika RS485 po zakończeniu transmisji. Gate zwalnia magistralę po ostatnim bicie, aby nie blokować zapytań CLU do kolejnego modułu.",
+    "Poprawka współpracy z Neo wymaga także aktualizacji Neo do wersji z analogiczną zmianą zwalniania RS485."
   ],
   "firmware": {
-    "version": "0.1.415",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.415.bin",
-    "size": 1313920,
-    "md5": "e602d9fd4bbf1144e82308635d22497c",
-    "sha256": "7a9f8b5e9e7a1e3d0bf633faecc3dbf9169cb5c673df67b475b2d09b362a1274"
+    "version": "0.1.416",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.416.bin",
+    "size": 1313888,
+    "md5": "ea537257bac24f0e6c86829f3371925d",
+    "sha256": "9e1724f93137ed3cbd62b0350c6a6ee7d218721151ff3783e23511963e13352c"
   },
   "littlefs": {
-    "version": "0.1.415",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.415.bin",
+    "version": "0.1.416",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.416.bin",
     "size": 4194304,
-    "md5": "28ffde8d337d2735d7b264d6dec21c1b",
-    "sha256": "6f44ba81286635ecbb2518a5b5c59dfd45ea56dee3420e2d6b3157e9c2cc4f61"
+    "md5": "0d3bb0cc587814435ad4fc5544bddaba",
+    "sha256": "f2eb824edbe647be0ecfef2b8e6f3fa9281bc88047c3c9a8ad532cea30357f69"
   },
   "dgu": {
-    "version": "0.1.415",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.415.dgu",
-    "size": 5508664,
-    "md5": "fad73d9e95fc5b2705f6e529f9919578",
-    "sha256": "ad402faf955196f9a9a2cdf29ed57843821f88bbbcb7cc68005061e1fe7a1791"
+    "version": "0.1.416",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.416.dgu",
+    "size": 5508632,
+    "md5": "22fde387069c77ac9a6a85f25eba200c",
+    "sha256": "2145318dd95f9c3f13df41ffabaf1cebee1fb2e0ff9989abfe2612e2c764cf3b"
   }
 }
