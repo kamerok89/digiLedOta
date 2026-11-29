@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.116",
+      "firmware_version": "2.0.0.116",
+      "filesystem_version": "2.0.0.116",
+      "date": "2026-11-29T00:01:55+00:00",
+      "title": "Odczyt kanałów RGBW przez TF-Bus",
+      "changes": [
+        "Dodano raportowanie rejestrów R, G, B i W do obiektów LED_CHANNEL.Value w CLU, razem z napięciem zasilania."
+      ]
+    },
+    {
       "version": "2.0.0.115",
       "firmware_version": "2.0.0.115",
       "filesystem_version": "2.0.0.115",
