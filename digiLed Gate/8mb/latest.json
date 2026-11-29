@@ -1,33 +1,33 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.422",
+  "version": "0.1.423",
   "hardware": "SEEED_XIAO_ESP32S3_8MB",
   "partition_scheme": "ota_littlefs_8mb",
-  "notes": "Konfigurowalne raportowane napięcie emulatora TF-BUS jak w Neo.",
+  "notes": "Poprawki wyglądu ustawień napięcia emulatora TF-BUS.",
   "changes": [
-    "Ustawienia emulatora TF-BUS: symulowane napięcie 0–60 V z dokładnością do 0,01 V, przekazywane do CLU w odpowiedzi na polling.",
-    "Zmiana bez restartu; zapis po restarcie i w kopii konfiguracji. Domyślna wartość 23,90 V."
+    "Poprawiono ikonę U+E713 i położenie przycisku ustawień emulatora TF-BUS po prawej stronie na wysokości wyboru profilu, jak w Neo.",
+    "Usunięto strzałki zmiany wartości i podświetlenie przy fokusie pola raportowanego napięcia."
   ],
   "firmware": {
-    "version": "0.1.422",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.422.bin",
+    "version": "0.1.423",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.423.bin",
     "size": 1322496,
-    "md5": "d68bf730b70e2f007f022142ac0db874",
-    "sha256": "4f88a8a1a177af951bbbccedb37c1f008b712bf0d23e94a8d3b7c83232a381ad"
+    "md5": "454546248973b19d75dc783ff8798c33",
+    "sha256": "94d080b3e24bce04e3ca69080b413149f91104ba4c429f2addfb6caa0bcf0d07"
   },
   "littlefs": {
-    "version": "0.1.422",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.422.bin",
+    "version": "0.1.423",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.423.bin",
     "size": 4194304,
-    "md5": "5cc1a409f892d23f5c864fe868bbe854",
-    "sha256": "bc0a7f34036ac7a67a26fb3cb5d1f2264ba190e07f76239abb4aaee7b6f7dad3"
+    "md5": "37437bb9990eff4ec1c1bb751f7f2605",
+    "sha256": "3bf5833d77a2d3b2a1b0ee4ed9f9b84ac425693367345f68939a21804adec8ec"
   },
   "dgu": {
-    "version": "0.1.422",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.422.dgu",
+    "version": "0.1.423",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.423.dgu",
     "size": 5517240,
-    "md5": "8e2dd475da7dcb560170f35262080a68",
-    "sha256": "6cbe29f35f4126e04f85efe83c0af3385787934db3d63090779fe0b10d83ecb2"
+    "md5": "1cddaf3e99b5af36e088f46937ee9da1",
+    "sha256": "722e2a586d665096aeecb09d7a0d454d8b1ea25fc014e584db22862b8e3416f8"
   }
 }
