@@ -1,33 +1,33 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.419",
+  "version": "0.1.420",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_littlefs_16mb",
-  "notes": "Nowy profil pinoutu Seeed XIAO ESP32-S3.",
+  "notes": "Automatyczne odzyskiwanie komunikacji z nRF24.",
   "changes": [
-    "Dodano osobny profil Seeed XIAO ESP32-S3: MAX3485 DI=GPIO1/D0, DE+RE=GPIO2/D1, RO=GPIO3/D2. nRF24: CE=GPIO4/D3, CSN=GPIO5/D4, SCK=GPIO7/D8, MISO=GPIO8/D9, MOSI=GPIO9/D10.",
-    "Nowe mapowanie można wybrać i zapisać w zakładce Pinout; jest zachowywane po restarcie i przywracane z kopii konfiguracji. Portal pokazuje oznaczenia D0–D10 płytki XIAO."
+    "Ponawianie inicjalizacji nRF24 co sekundę przez pierwsze 10 sekund, następnie co 5 sekund; automatyczne wykrywanie utraty radia i przywracanie jego ustawień bez restartu ESP.",
+    "Status radia i licznik prób w panelu MiLight Gate. Odzyskanie komunikacji nie odtwarza wcześniejszych komend."
   ],
   "firmware": {
-    "version": "0.1.419",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.419.bin",
-    "size": 1314000,
-    "md5": "d5c27272b3b46a3799f161425533f3d5",
-    "sha256": "d3195f6e533d20870ac4408256b762b70fa40d1603bb2abeacbd277a383806a9"
+    "version": "0.1.420",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.420.bin",
+    "size": 1314464,
+    "md5": "c98d6249289e768f48da16842559c33c",
+    "sha256": "6e2d32e8df663f07ccddf6bf7511ede15492de59d4d86275daee0c8553f6e968"
   },
   "littlefs": {
-    "version": "0.1.419",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.419.bin",
+    "version": "0.1.420",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.420.bin",
     "size": 12582912,
-    "md5": "917e8c321b9531e3a014eaee00d7e65c",
-    "sha256": "36d652fdd7c18ee9b607c17e392d6dbf74383755b905c3fbb926fb05d7735b5f"
+    "md5": "af68f9b74e0a1f586de2addc68ddf814",
+    "sha256": "c99660f2184ab0161671d607c46f19e739e19b5f81bcc4d2a5a8e4d200e8bb24"
   },
   "dgu": {
-    "version": "0.1.419",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.419.dgu",
-    "size": 13897355,
-    "md5": "00ade7a7d15e484541d79c8638972952",
-    "sha256": "a09e590a1ffbfeb896dd951d12171deaee244e4a21217c7b3a4453905d84a37c"
+    "version": "0.1.420",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.420.dgu",
+    "size": 13897819,
+    "md5": "33b504e5ca323ed71f6ef561a31e2e0e",
+    "sha256": "be4ae484868541650c836870c782aef723d6b04ab74c0b12bb5daab7399fc968"
   }
 }
