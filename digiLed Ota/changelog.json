@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.127",
+      "firmware_version": "2.0.0.127",
+      "filesystem_version": "2.0.0.127",
+      "date": "2026-11-29T10:36:24+00:00",
+      "title": "Żądania GET w tle z potwierdzeniem",
+      "changes": [
+        "Przyciski GET w przykładach HTTP wykonują żądanie w tle bez otwierania nowej strony. Toast informuje o powodzeniu lub błędzie, a przycisk jest blokowany na czas żądania."
+      ]
+    },
+    {
       "version": "2.0.0.126",
       "firmware_version": "2.0.0.126",
       "filesystem_version": "2.0.0.126",
