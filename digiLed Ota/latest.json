@@ -1,43 +1,43 @@
 {
   "product": "digiled-xiao-esp32s3",
   "channel": "stable",
-  "version": "2.0.0.116",
+  "version": "2.0.0.117",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_4m_config_16mb",
-  "firmware_version": "2.0.0.116",
-  "filesystem_version": "2.0.0.116",
-  "notes": "Odczyt kanałów RGBW przez TF-Bus",
+  "firmware_version": "2.0.0.117",
+  "filesystem_version": "2.0.0.117",
+  "notes": "Status TF-Bus obok Wi-Fi",
   "changes": [
-    "Dodano raportowanie rejestrów R, G, B i W do obiektów LED_CHANNEL.Value w CLU, razem z napięciem zasilania."
+    "Dodano okienko TF-Bus po lewej stronie statusu Wi-Fi z informacjami Online/Offline, adresem modułu, numerem seryjnym i wersją firmware. Po utracie połączenia okienko pokazuje Offline."
   ],
   "firmware": {
-    "version": "2.0.0.116",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.116.bin",
+    "version": "2.0.0.117",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.117.bin",
     "size": 1972688,
-    "md5": "D9F10C23808228DD92FE6577F031619B",
-    "sha256": "AB68E51E79608C1FEA17D8AEF82A5FF28F6A10EE7C7D0D2D147ADF2F9D8E2587"
+    "md5": "A79B48D7FEDD25897B0320F64FEDD8B7",
+    "sha256": "891592B617A8E40C1942819C9EDBB7BCFAF33C49C04BE5B2A160F5AB11D28782"
   },
   "littlefs": {
-    "version": "2.0.0.116",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.116.bin",
+    "version": "2.0.0.117",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.117.bin",
     "size": 7340032,
-    "md5": "FFC6D293EA38B73B31C55F185AAE7224",
-    "sha256": "FA0C540E4E9823FA524A0D7299C31E62C90AA732AEE19D1D330001C419BA7704"
+    "md5": "643A20717B8A5BC12D3389EE7B32F5B0",
+    "sha256": "637B042E81C49F85FD867DDE6B6F425394BC7DE0DD1CFB65A89DA430B724B32C"
   },
   "filesystem": {
-    "version": "2.0.0.116",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.116.bin",
+    "version": "2.0.0.117",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.117.bin",
     "size": 7340032,
-    "md5": "FFC6D293EA38B73B31C55F185AAE7224",
-    "sha256": "FA0C540E4E9823FA524A0D7299C31E62C90AA732AEE19D1D330001C419BA7704"
+    "md5": "643A20717B8A5BC12D3389EE7B32F5B0",
+    "sha256": "637B042E81C49F85FD867DDE6B6F425394BC7DE0DD1CFB65A89DA430B724B32C"
   },
   "dgu": {
-    "version": "2.0.0.116",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.116.dgu",
+    "version": "2.0.0.117",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.117.dgu",
     "size": 9313177,
-    "md5": "F04E88484E461A21AD1E9B75B1C495C0",
-    "sha256": "6B7C64B947CF7F23590840895CCDC38EF1733E78270921994285C4851239A286"
+    "md5": "9A7DC8724DF687F0823FB98B0CD831FD",
+    "sha256": "F2FFEC721F3A87DEE26B9F750FF1A243D1767682546FCD949FCF9BA866AD90E6"
   },
-  "build_time": "2026-11-29T00:01:55+00:00",
+  "build_time": "2026-11-29T00:47:24+00:00",
   "changelog_url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/changelog.json"
 }
