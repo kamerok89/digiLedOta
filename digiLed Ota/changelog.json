@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.125",
+      "firmware_version": "2.0.0.125",
+      "filesystem_version": "2.0.0.125",
+      "date": "2026-11-29T10:02:04+00:00",
+      "title": "Poprawiony wygląd i działanie wyboru HTTP",
+      "changes": [
+        "Oddzielono wybór trybu HTTP od kontrolek efektów, eliminując błędny napis FX 0. Poprawiono wygląd w obu motywach oraz wyświetlanie listy bez obcinania przez panel integracji."
+      ]
+    },
+    {
       "version": "2.0.0.124",
       "firmware_version": "2.0.0.124",
       "filesystem_version": "2.0.0.124",
