@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.132",
+      "firmware_version": "2.0.0.132",
+      "filesystem_version": "2.0.0.132",
+      "date": "2026-11-29T12:17:39+00:00",
+      "title": "Trzy segmenty postępu aktualizacji OTA",
+      "changes": [
+        "Pasek aktualizacji z GitHub zachowuje postęp pobierania i pokazuje trzy segmenty: fioletowe pobieranie, niebieski firmware i żółty portal, z przerwami o szerokości 1 piksela dopasowanymi do motywu."
+      ]
+    },
+    {
       "version": "2.0.0.131",
       "firmware_version": "2.0.0.131",
       "filesystem_version": "2.0.0.131",
