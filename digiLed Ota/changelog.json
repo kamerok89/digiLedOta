@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.121",
+      "firmware_version": "2.0.0.121",
+      "filesystem_version": "2.0.0.121",
+      "date": "2026-11-29T01:33:26+00:00",
+      "title": "Widoczna zawartość karty MiLight",
+      "changes": [
+        "Naprawiono pustą kartę MiLight: usunięto ukrywanie zawartości odziedziczone po poprzednim zwijanym panelu."
+      ]
+    },
+    {
       "version": "2.0.0.120",
       "firmware_version": "2.0.0.120",
       "filesystem_version": "2.0.0.120",
