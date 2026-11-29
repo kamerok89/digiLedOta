@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.128",
+      "firmware_version": "2.0.0.128",
+      "filesystem_version": "2.0.0.128",
+      "date": "2026-11-29T10:54:19+00:00",
+      "title": "MQTT i automatyczne wykrywanie w Home Assistant",
+      "changes": [
+        "Dodano konfigurację połączenia z brokerem Mosquitto, status Online/Offline, automatyczne ponawianie połączenia oraz Home Assistant Discovery.",
+        "Udostępniono światło główne i sceny jako światła Home Assistant z obsługą włączania, jasności i koloru. Stan synchronizuje się ze sterowaniem z portalu, MiLight i TF-Bus.",
+        "Dodano bezpieczne zachowanie zapisanego hasła, import i eksport konfiguracji MQTT oraz przycisk ponownego wykrywania urządzenia."
+      ]
+    },
+    {
       "version": "2.0.0.127",
       "firmware_version": "2.0.0.127",
       "filesystem_version": "2.0.0.127",
