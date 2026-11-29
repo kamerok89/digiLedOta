@@ -1,43 +1,43 @@
 {
   "product": "digiled-xiao-esp32s3",
   "channel": "stable",
-  "version": "2.0.0.119",
+  "version": "2.0.0.120",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_4m_config_16mb",
-  "firmware_version": "2.0.0.119",
-  "filesystem_version": "2.0.0.119",
-  "notes": "Wspólne karty integracji",
+  "firmware_version": "2.0.0.120",
+  "filesystem_version": "2.0.0.120",
+  "notes": "Poprawione przełączanie kart integracji",
   "changes": [
-    "Dodano karty HTTP, MQTT i MiLight. Ustawienia zewnętrznego API przeniesiono do HTTP, a istniejący panel MiLight do osobnej karty. Karta MQTT informuje o niedostępności integracji."
+    "Naprawiono otwieranie kart HTTP, MQTT i MiLight. Wszystkie karty integracji korzystają ze wspólnej obsługi kliknięcia."
   ],
   "firmware": {
-    "version": "2.0.0.119",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.119.bin",
+    "version": "2.0.0.120",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.120.bin",
     "size": 1972688,
-    "md5": "93827B0635E219F2B286548986AFA4B7",
-    "sha256": "2FBC2F05D2DFD8B7D50C22627B83C0C807A0546FCAADCC29D8D4B25A078D87E9"
+    "md5": "BB09B7B001C5B9525EC6AC45EE25695C",
+    "sha256": "740748B4F3F324FC00B5ECF34A2382CDBDFC819F1AFF04F868E6B83CDEA244FC"
   },
   "littlefs": {
-    "version": "2.0.0.119",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.119.bin",
+    "version": "2.0.0.120",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.120.bin",
     "size": 7340032,
-    "md5": "441CFA30108AB20111CB3CCC8BADF71F",
-    "sha256": "F8B0475D6AD596038E27AB0C90EE2DC68C3009A05B0E54FC3E6AB1989B25980C"
+    "md5": "C25B3A2B12B8E7AED680A1243CF5B263",
+    "sha256": "B7F49CEC74C3CC556E6F2D1ACF7EC87D649D42DADE391655EEC8D289DB1EF3CF"
   },
   "filesystem": {
-    "version": "2.0.0.119",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.119.bin",
+    "version": "2.0.0.120",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.120.bin",
     "size": 7340032,
-    "md5": "441CFA30108AB20111CB3CCC8BADF71F",
-    "sha256": "F8B0475D6AD596038E27AB0C90EE2DC68C3009A05B0E54FC3E6AB1989B25980C"
+    "md5": "C25B3A2B12B8E7AED680A1243CF5B263",
+    "sha256": "B7F49CEC74C3CC556E6F2D1ACF7EC87D649D42DADE391655EEC8D289DB1EF3CF"
   },
   "dgu": {
-    "version": "2.0.0.119",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.119.dgu",
+    "version": "2.0.0.120",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.120.dgu",
     "size": 9313177,
-    "md5": "D00019BC75CD7D60FDF8D0E9E1813E39",
-    "sha256": "C72A9D65487409FA5E86EE7D5BAB9F750F4259E7D7E9BB28A9DB0258C55DFA53"
+    "md5": "65AA9FBE1988B2D3B69633E2491359C3",
+    "sha256": "84777195D05300C6EAD90F57942F6F5BC13638BF1F1C4216AA0AD3E0F3B33B6A"
   },
-  "build_time": "2026-11-29T01:08:49+00:00",
+  "build_time": "2026-11-29T01:17:29+00:00",
   "changelog_url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/changelog.json"
 }
