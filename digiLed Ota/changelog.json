@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.136",
+      "firmware_version": "2.0.0.136",
+      "filesystem_version": "2.0.0.136",
+      "date": "2026-11-29T17:09:02+00:00",
+      "title": "TF-BUS: współpraca Neo i Gate bez przetrzymywania RS485",
+      "changes": [
+        "Usunięto dodatkowe około 2,8 ms aktywnego nadajnika po odpowiedzi RGBW. Neo zwalnia RS485 po zakończeniu transmisji, aby nie blokować kolejnego zapytania CLU do Gate."
+      ]
+    },
+    {
       "version": "2.0.0.135",
       "firmware_version": "2.0.0.135",
       "filesystem_version": "2.0.0.135",
