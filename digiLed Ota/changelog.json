@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.139",
+      "firmware_version": "2.0.0.139",
+      "filesystem_version": "2.0.0.139",
+      "date": "2026-11-29T22:22:12+00:00",
+      "title": "Położenie komunikatu zmian TF-Bus",
+      "changes": [
+        "Przeniesiono komunikat Niezapisane zmiany do nagłówka panelu TF-Bus, nad profilem modułu i przyciskiem ustawień; usunięto powielony status podczas edycji."
+      ]
+    },
+    {
       "version": "2.0.0.138",
       "firmware_version": "2.0.0.138",
       "filesystem_version": "2.0.0.138",
