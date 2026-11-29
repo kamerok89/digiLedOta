@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.138",
+      "firmware_version": "2.0.0.138",
+      "filesystem_version": "2.0.0.138",
+      "date": "2026-11-29T21:05:44+00:00",
+      "title": "Profil RS232 Controller do testów TF-Bus",
+      "changes": [
+        "Dodano profil digiLed Gate RS232 Controller zgodny z identyfikacją 0x2B oraz terminal odebranych ramek HEX i ASCII bez wykonywania komend."
+      ]
+    },
+    {
       "version": "2.0.0.136",
       "firmware_version": "2.0.0.136",
       "filesystem_version": "2.0.0.136",
