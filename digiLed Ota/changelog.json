@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.130",
+      "firmware_version": "2.0.0.130",
+      "filesystem_version": "2.0.0.130",
+      "date": "2026-11-29T11:50:36+00:00",
+      "title": "Uporządkowane ustawienia urządzenia",
+      "changes": [
+        "Pogrupowano konfigurację w sekcje: Światło i efekty, Integracje i czas, Sprzęt oraz Portal i wydajność.",
+        "Przeniesiono Sound Reactive do scen, Wbudowaną LED do Pinoutu, a skalę interfejsu na dół konfiguracji i domyślnie ją zwinięto.",
+        "Zmieniono nazwę Usługi i odświeżanie na Moduły i odświeżanie. Zachowano niezależne rozwijanie kafelków."
+      ]
+    },
+    {
       "version": "2.0.0.129",
       "firmware_version": "2.0.0.129",
       "filesystem_version": "2.0.0.129",
