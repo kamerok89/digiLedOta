@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.129",
+      "firmware_version": "2.0.0.129",
+      "filesystem_version": "2.0.0.129",
+      "date": "2026-11-29T11:22:00+00:00",
+      "title": "Spójny wygląd integracji",
+      "changes": [
+        "Ujednolicono nagłówki, przełączniki, przyciski zapisu i pola integracji HTTP, MQTT, TF-Bus oraz Modbus TCP i RTU.",
+        "Wyłączone integracje ukrywają ustawienia i diagnostykę. MiLight zachowuje dotychczasowy wygląd.",
+        "Przełączniki Modbus TCP i RTU zapisują zmiany po użyciu przycisku Zapisz."
+      ]
+    },
+    {
       "version": "2.0.0.128",
       "firmware_version": "2.0.0.128",
       "filesystem_version": "2.0.0.128",
