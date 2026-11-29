@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.131",
+      "firmware_version": "2.0.0.131",
+      "filesystem_version": "2.0.0.131",
+      "date": "2026-11-29T12:05:55+00:00",
+      "title": "Elementy integracji w stylu MiLight",
+      "changes": [
+        "Przyciski główne i pomocnicze oraz pola integracji otrzymały wygląd zgodny z MiLight.",
+        "Poprawiono jasne suwaki przełączników i miętowy kolor włączenia.",
+        "Poprawiono kolory statusów TF-Bus, opisów, menu wyboru i paneli diagnostycznych w jasnym motywie."
+      ]
+    },
+    {
       "version": "2.0.0.130",
       "firmware_version": "2.0.0.130",
       "filesystem_version": "2.0.0.130",
