@@ -1,33 +1,34 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.420",
+  "version": "0.1.421",
   "hardware": "SEEED_XIAO_ESP32S3_8MB",
   "partition_scheme": "ota_littlefs_8mb",
   "notes": "Automatyczne odzyskiwanie komunikacji z nRF24.",
   "changes": [
     "Ponawianie inicjalizacji nRF24 co sekundę przez pierwsze 10 sekund, następnie co 5 sekund; automatyczne wykrywanie utraty radia i przywracanie jego ustawień bez restartu ESP.",
-    "Status radia i licznik prób w panelu MiLight Gate. Odzyskanie komunikacji nie odtwarza wcześniejszych komend."
+    "Status radia i licznik prób w panelu MiLight Gate. Odzyskanie komunikacji nie odtwarza wcześniejszych komend.",
+    "Poprawiono wygląd etykiety gotowości RF, aby tekst nie przejmował stylu kropki statusu."
   ],
   "firmware": {
-    "version": "0.1.420",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.420.bin",
+    "version": "0.1.421",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.421.bin",
     "size": 1314464,
-    "md5": "1edf84950ab65cc4c12e473f7dbca4a5",
-    "sha256": "fc1d351aa030dc38a3df96f93dffac51c62ac005e58146ea8e07d7f66bc4b839"
+    "md5": "b00ffc06e500521b90e746011f0c1251",
+    "sha256": "a622bc3f7f2a9e786bf2b042a9a107e017cf5d45c6c9172e092235a335fa1e92"
   },
   "littlefs": {
-    "version": "0.1.420",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.420.bin",
+    "version": "0.1.421",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.421.bin",
     "size": 4194304,
-    "md5": "67e322909fade651f08e0db02a09d775",
-    "sha256": "38546d7b286fb8795017aab5c949beecf178ac0aaf95cbb5feffda9135dad265"
+    "md5": "705ee2700327a477afd5c051559e1905",
+    "sha256": "caa11915cb8979955c4f73b4fb08845fc9713d7795b4098c27d29424958ae53e"
   },
   "dgu": {
-    "version": "0.1.420",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.420.dgu",
+    "version": "0.1.421",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.421.dgu",
     "size": 5509208,
-    "md5": "36b76cde68f388e459e3047d0757a5d1",
-    "sha256": "818de8831581e40dcce116fa0e72c5e509e30bfc15bff7801b0b3bcb8df2bc2c"
+    "md5": "6d6904e9a8de6087caeb80d33257a3f7",
+    "sha256": "956e5e971916ca3f3c0f5e192c0ac5d348ae3bdc4b9cf55643d081708bf87bc6"
   }
 }
