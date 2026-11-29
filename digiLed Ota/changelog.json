@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.135",
+      "firmware_version": "2.0.0.135",
+      "filesystem_version": "2.0.0.135",
+      "date": "2026-11-29T13:08:02+00:00",
+      "title": "Spójny wygląd konsol TF-BUS i RGBW",
+      "changes": [
+        "Konsolę RGBW przeniesiono na sam dół panelu TF-BUS i ujednolicono wygląd zwiniętych konsol. W jasnym motywie obie konsole mają delikatne obramowanie dopasowane do reszty widoku."
+      ]
+    },
+    {
       "version": "2.0.0.134",
       "firmware_version": "2.0.0.134",
       "filesystem_version": "2.0.0.134",
