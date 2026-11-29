@@ -1,35 +1,34 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.427",
+  "version": "0.1.428",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_littlefs_16mb",
-  "notes": "Naprawa rozpoznawania GATE HTTP w Object Managerze: zgodność nazw plików z FAT.",
+  "notes": "Naprawa wysyłania projektu OM po zamknięciu pięciominutowego okna konfiguracji.",
   "changes": [
-    "Poprawiono TFTP na LittleFS: config.txt i CONFIG.TXT wskazują ten sam plik konfiguracji GATE HTTP.",
-    "Nazwy plików projektu przy wysyłaniu do bramki są normalizowane do MAIN.LUA, OM.LUA i USER.LUA.",
-    "Poprawiono Lua loadfile, dofile, io.open i require dla nazw plików CLU oraz ścieżek a: i p:.",
-    "Przyczynę potwierdzono odczytem TFTP z fizycznej bramki: małe litery dawały file not found, wielkie zwracały poprawną konfigurację."
+    "OM z kluczem projektu może otworzyć transfer TFTP również po pięciu minutach od startu bramki.",
+    "Zachowano ograniczenie sesji TFTP do komputera, który otworzył ją kluczem projektu.",
+    "Discovery, zmiana kluczy i adresu IP nadal podlegają oknu konfiguracji."
   ],
   "firmware": {
-    "version": "0.1.427",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.427.bin",
-    "size": 1682624,
-    "md5": "b3179be6a561216fead8d80a75aa75be",
-    "sha256": "28cc84aeac511087ac7cd14eb030c74535737316c95fcfa69cc043154cc91642"
+    "version": "0.1.428",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.428.bin",
+    "size": 1682576,
+    "md5": "f178fa7cb59d009d7b539cea58cd83ba",
+    "sha256": "e1f40f3e5a06f9c7a8c35a8556b329cbba0d287a5933772c94e9dae23adc04f5"
   },
   "littlefs": {
-    "version": "0.1.427",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.427.bin",
+    "version": "0.1.428",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.428.bin",
     "size": 12582912,
-    "md5": "de35aad9b13881e9decace143abf39f3",
-    "sha256": "2ba3e6c6f7393b6dc9832dc93d0dec0fc786c4aab165ddee919f4b259d266fce"
+    "md5": "a5e31915c327840f1aee9a8242f8e393",
+    "sha256": "8052d2bc70c2fc2678990b58118fbb5ecbf642aab179e19bd864d9a4142100bb"
   },
   "dgu": {
-    "version": "0.1.427",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.427.dgu",
-    "size": 14265979,
-    "md5": "b091b4a46e9ba631849fac21b7755290",
-    "sha256": "a1883f52a0b6b9b114df12821f3da7c5c038d4107fba89da79514928e6842c84"
+    "version": "0.1.428",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.428.dgu",
+    "size": 14265931,
+    "md5": "577fda98c19e5cb4c36c1c00c46b7053",
+    "sha256": "273e865b3f25283e93bf897d1deb5beddae61488abe73f08d45b93d009b23f02"
   }
 }
