@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.133",
+      "firmware_version": "2.0.0.133",
+      "filesystem_version": "2.0.0.133",
+      "date": "2026-11-29T12:30:52+00:00",
+      "title": "Czytelna kolorystyka synchronizacji czasu",
+      "changes": [
+        "Dopasowano jasny panel NTP do kolorystyki integracji i poprawiono widoczność strzałek wyboru strefy czasowej oraz ustawień zaawansowanych."
+      ]
+    },
+    {
       "version": "2.0.0.132",
       "firmware_version": "2.0.0.132",
       "filesystem_version": "2.0.0.132",
