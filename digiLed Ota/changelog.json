@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.146",
+      "firmware_version": "2.0.0.146",
+      "filesystem_version": "2.0.0.146",
+      "date": "2026-12-04T19:26:34+00:00",
+      "title": "Nowe przykłady sterowania HTTP",
+      "changes": [
+        "Zastąpiono przykłady URL listą sterowania kierunkiem sceny 1, wszystkimi scenami i globalnymi parametrami koloru oraz temperaturą bieli.",
+        "Umożliwiono niezależne ustawianie składowych koloru globalnego przez HTTP bez zmiany pozostałych wartości."
+      ]
+    },
+    {
       "version": "2.0.0.145",
       "firmware_version": "2.0.0.145",
       "filesystem_version": "2.0.0.145",
