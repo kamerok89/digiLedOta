@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.149",
+      "firmware_version": "2.0.0.149",
+      "filesystem_version": "2.0.0.149",
+      "date": "2026-12-04T20:50:03+00:00",
+      "title": "Sterowanie HTTP zgodne z kierunkiem sceny",
+      "changes": [
+        "Dodano na początku listy przykłady Włącz scenę 1 i Wyłącz scenę 1.",
+        "Komendy HTTP pojedynczej sceny bez direction i inverted korzystają z kierunku zapisanego w ustawieniach sceny; jawnie podany kierunek zachowuje pierwszeństwo."
+      ]
+    },
+    {
       "version": "2.0.0.148",
       "firmware_version": "2.0.0.148",
       "filesystem_version": "2.0.0.148",

@@ -1,43 +1,44 @@
 {
   "product": "digiled-xiao-esp32s3",
   "channel": "stable",
-  "version": "2.0.0.148",
+  "version": "2.0.0.149",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_4m_config_16mb",
-  "firmware_version": "2.0.0.148",
-  "filesystem_version": "2.0.0.148",
-  "notes": "Poprawiony układ pomocy API",
+  "firmware_version": "2.0.0.149",
+  "filesystem_version": "2.0.0.149",
+  "notes": "Sterowanie HTTP zgodne z kierunkiem sceny",
   "changes": [
-    "Sekcję Biel i schematy umieszczono bezpośrednio pod Konfiguracją globalną, z szerokością i stylem nagłówka zgodnymi z pozostałymi sekcjami pomocy."
+    "Dodano na początku listy przykłady Włącz scenę 1 i Wyłącz scenę 1.",
+    "Komendy HTTP pojedynczej sceny bez direction i inverted korzystają z kierunku zapisanego w ustawieniach sceny; jawnie podany kierunek zachowuje pierwszeństwo."
   ],
   "firmware": {
-    "version": "2.0.0.148",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.148.bin",
-    "size": 2000544,
-    "md5": "47C66BF2522FCB35477DBFD85C36F3F0",
-    "sha256": "33F68C66D12EB82C4CC796A8DAC2FFC46E47FCC5275BD783A8A1C302DBFCA884"
+    "version": "2.0.0.149",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.149.bin",
+    "size": 2000688,
+    "md5": "62C6964578463E8DCA2062FE3F03D17C",
+    "sha256": "BEB4F98D8CE7B97287156FC92687DD4B7FA8B4AF6D77785E0D9BEA03179544C2"
   },
   "littlefs": {
-    "version": "2.0.0.148",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.148.bin",
+    "version": "2.0.0.149",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.149.bin",
     "size": 7340032,
-    "md5": "75AF7886337B24157E819EB37347E24C",
-    "sha256": "E373637D595BC1079018BA3866B7AD4AC9BACA888D60FA1CD78C62CB33FB6F37"
+    "md5": "52B0DC2D2D9600DBEC088EB0943FCFBD",
+    "sha256": "F317AFF4EEFFB971DF912EE72A5A90B92C779A57C5E9E66F5474CF91D6867032"
   },
   "filesystem": {
-    "version": "2.0.0.148",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.148.bin",
+    "version": "2.0.0.149",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.149.bin",
     "size": 7340032,
-    "md5": "75AF7886337B24157E819EB37347E24C",
-    "sha256": "E373637D595BC1079018BA3866B7AD4AC9BACA888D60FA1CD78C62CB33FB6F37"
+    "md5": "52B0DC2D2D9600DBEC088EB0943FCFBD",
+    "sha256": "F317AFF4EEFFB971DF912EE72A5A90B92C779A57C5E9E66F5474CF91D6867032"
   },
   "dgu": {
-    "version": "2.0.0.148",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.148.dgu",
-    "size": 9341033,
-    "md5": "E92862F1165B985DA68052691879AE4E",
-    "sha256": "BA04FF08C7ABCFECFD5CBBDE1C975ECDD472AA0F61BF9084B0A79AAAC9BFB9D0"
+    "version": "2.0.0.149",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.149.dgu",
+    "size": 9341177,
+    "md5": "03A9ACBD45FE3252C17653A01CF99CA6",
+    "sha256": "FDFAB080D40C4006D6F756E6065F55C9E8017C795E6D8D33AE2944CC12B4C9B4"
   },
-  "build_time": "2026-12-04T20:47:22+00:00",
+  "build_time": "2026-12-04T20:50:03+00:00",
   "changelog_url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/changelog.json"
 }
