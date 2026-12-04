@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.143",
+      "firmware_version": "2.0.0.143",
+      "filesystem_version": "2.0.0.143",
+      "date": "2026-12-04T18:51:41+00:00",
+      "title": "Spójne rozwijanie kafelka skali interfejsu",
+      "changes": [
+        "Ujednolicono przycisk rozwijania skali interfejsu z pozostałymi kafelkami, dodając podświetlenie i płynny obrót strzałki podczas rozwijania oraz zwijania."
+      ]
+    },
+    {
       "version": "2.0.0.142",
       "firmware_version": "2.0.0.142",
       "filesystem_version": "2.0.0.142",
