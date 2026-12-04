@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.147",
+      "firmware_version": "2.0.0.147",
+      "filesystem_version": "2.0.0.147",
+      "date": "2026-12-04T20:43:19+00:00",
+      "title": "Pomoc HTTP w siatce przykładów",
+      "changes": [
+        "Przeniesiono przycisk Otwórz /api/help do wolnego miejsca w prawym dolnym rogu siatki przykładów URL."
+      ]
+    },
+    {
       "version": "2.0.0.146",
       "firmware_version": "2.0.0.146",
       "filesystem_version": "2.0.0.146",
