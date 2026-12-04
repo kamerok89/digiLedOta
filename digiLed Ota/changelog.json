@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.142",
+      "firmware_version": "2.0.0.142",
+      "filesystem_version": "2.0.0.142",
+      "date": "2026-12-04T18:45:51+00:00",
+      "title": "Spójna typografia kafelka skali interfejsu",
+      "changes": [
+        "Dopasowano krój, rozmiar i grubość tytułu Skala interfejsu do nagłówków pozostałych kafelków konfiguracji."
+      ]
+    },
+    {
       "version": "2.0.0.141",
       "firmware_version": "2.0.0.141",
       "filesystem_version": "2.0.0.141",
