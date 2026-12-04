@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.141",
+      "firmware_version": "2.0.0.141",
+      "filesystem_version": "2.0.0.141",
+      "date": "2026-12-04T18:37:49+00:00",
+      "title": "Ikona kafelka skali interfejsu",
+      "changes": [
+        "Dodano ikonę skali interfejsu spójną z ikonami pozostałych kafelków konfiguracji."
+      ]
+    },
+    {
       "version": "2.0.0.140",
       "firmware_version": "2.0.0.140",
       "filesystem_version": "2.0.0.140",
