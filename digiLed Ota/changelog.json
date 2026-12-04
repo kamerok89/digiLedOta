@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.144",
+      "firmware_version": "2.0.0.144",
+      "filesystem_version": "2.0.0.144",
+      "date": "2026-12-04T18:57:35+00:00",
+      "title": "Czytelny chevron skali w jasnym motywie",
+      "changes": [
+        "Poprawiono kolor strzałki rozwijania skali interfejsu w jasnym motywie, dopasowując go do pozostałych kafelków."
+      ]
+    },
+    {
       "version": "2.0.0.143",
       "firmware_version": "2.0.0.143",
       "filesystem_version": "2.0.0.143",
