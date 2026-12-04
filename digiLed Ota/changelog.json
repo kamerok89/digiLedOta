@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.145",
+      "firmware_version": "2.0.0.145",
+      "filesystem_version": "2.0.0.145",
+      "date": "2026-12-04T19:08:45+00:00",
+      "title": "Adres brokera MQTT z prefiksem HTTP",
+      "changes": [
+        "Adres brokera MQTT można wkleić z prefiksem http:// i końcowym ukośnikiem. Portal i firmware automatycznie normalizują adres przed zapisem i połączeniem."
+      ]
+    },
+    {
       "version": "2.0.0.144",
       "firmware_version": "2.0.0.144",
       "filesystem_version": "2.0.0.144",
