@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.150",
+      "firmware_version": "2.0.0.150",
+      "filesystem_version": "2.0.0.150",
+      "date": "2026-12-05T09:37:33+00:00",
+      "title": "Płynne przejścia koloru scen przez HTTP",
+      "changes": [
+        "Zmiana lokalnego koloru sceny przez HTTP zachowuje bieżący kolor renderowany i respektuje ustawiony czas oraz tryb przejścia.",
+        "Usunięto natychmiastowy skok koloru powodowany ponowną konfiguracją sceny; powtórzenie tego samego koloru nie restartuje przejścia."
+      ]
+    },
+    {
       "version": "2.0.0.149",
       "firmware_version": "2.0.0.149",
       "filesystem_version": "2.0.0.149",
