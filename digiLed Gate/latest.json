@@ -1,34 +1,34 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.437",
+  "version": "0.1.438",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_littlefs_16mb",
-  "notes": "Synchronizacja czasu dla HTTPS i diagnostyka odpowiedzi HTTP.",
+  "notes": "Poprawa alokacji pamięci TLS dla połączeń HTTPS.",
   "changes": [
-    "Dodano synchronizację NTP zegara wymaganego do weryfikacji certyfikatów HTTPS.",
-    "Żądania HTTPS czekają na synchronizację czasu; weryfikacja certyfikatów pozostaje włączona.",
-    "Konsola GATE HTTP pokazuje kod odpowiedzi lub przyczynę błędu połączenia, braku NTP i przekroczenia bufora."
+    "mbedTLS korzysta najpierw z PSRAM zamiast wyłącznie z wewnętrznego RAM.",
+    "Usunięto przyczynę błędów alokacji RSA/MPI -0x4290 i -0x10 przy weryfikacji certyfikatów HTTPS.",
+    "Zachowano weryfikację certyfikatów i awaryjny przydział pamięci wewnętrznej."
   ],
   "firmware": {
-    "version": "0.1.437",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.437.bin",
-    "size": 1690832,
-    "md5": "767698806a5afe554f0670c07d020c01",
-    "sha256": "f7e19f68def3c29bf1fb51642352e1337deb9e3a2833fb36ad1a02dba225038f"
+    "version": "0.1.438",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.438.bin",
+    "size": 1691120,
+    "md5": "29d3d32e8752fa00d84f7f2ad07ff83b",
+    "sha256": "3c8b6257339b1682b2b8fbce57140a7ac771d70f964512ff39e3ac1b1dfcc93b"
   },
   "littlefs": {
-    "version": "0.1.437",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.437.bin",
+    "version": "0.1.438",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.438.bin",
     "size": 12582912,
-    "md5": "f92bab7316ec18565bc8063b9f94fba1",
-    "sha256": "0138f8dcdda6fa4478d50392d346bcd60a25fe3be4914f4380f2a99792294489"
+    "md5": "0c67a326f3ee30da9d0c6ad1e9adff2e",
+    "sha256": "a8b31c1eac3a275953180103cdefcbdf6ece6f4276d6c49196368869288e29bd"
   },
   "dgu": {
-    "version": "0.1.437",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.437.dgu",
-    "size": 14274187,
-    "md5": "0cb9c0fa12644f91778d184a05ed19b1",
-    "sha256": "013c55b6f044506ca47b32d1e6beecc2e1c0b1cb2046eee5e6f4dfe594528aa6"
+    "version": "0.1.438",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.438.dgu",
+    "size": 14274475,
+    "md5": "5e37399b7927d6959fdb19d34c867884",
+    "sha256": "271e79a59a25699f8af321b526755eb0c42f5b8c42f7c5006eed23bb1bb6cd0e"
   }
 }
