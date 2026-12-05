@@ -1,34 +1,34 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.431",
+  "version": "0.1.432",
   "hardware": "SEEED_XIAO_ESP32S3_8MB",
   "partition_scheme": "ota_littlefs_8mb",
-  "notes": "Automatyczne odświeżanie stanów cech w myGrenton.",
+  "notes": "Nowy układ konfiguracji GATE HTTP spójny z LED RGBW DIN.",
   "changes": [
-    "Rejestracja myGrenton z adresem i portem 0,0 używa źródłowego adresu IP i portu UDP aplikacji.",
-    "Wyrejestrowanie subskrypcji rozpoznaje ten sam adres klienta.",
-    "Powiadomienie o zmianie cechy potwierdzono na działającym Gate po rejestracji poprawnego adresu."
+    "Panel numeru seryjnego, firmware emulatora, PIN do OM z kopiowaniem i komunikacji.",
+    "Zwijana konsola i instrukcja Object Manager oraz wiersz ostatniego zdarzenia.",
+    "Wspólny zapis profilu i wyjścia HTTP/MiLight przyciskiem Zapisz zmiany."
   ],
   "firmware": {
-    "version": "0.1.431",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.431.bin",
-    "size": 1684416,
-    "md5": "e66f58744890e33b9477ff00a9b597f6",
-    "sha256": "67b89742d1fe1bdcb81690ca6b06f0f9ec0b773f3b1e49ee37d6eff9c6033c82"
+    "version": "0.1.432",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.432.bin",
+    "size": 1684464,
+    "md5": "10d62df415d659e4342d64b12f1df6fa",
+    "sha256": "0163f11cdc9bb47e026ebb335e2f0c505ada626dfc414a52517ccd8e6563eea2"
   },
   "littlefs": {
-    "version": "0.1.431",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.431.bin",
+    "version": "0.1.432",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.432.bin",
     "size": 4194304,
-    "md5": "c20f33cdc3a0adbb34c6540ffc12d54e",
-    "sha256": "17c5ee8a8b77d34f29d3c3c3c4905b1a5f6a430118c3bff81ae4fe232ee4ff2c"
+    "md5": "d66782614f50f0b827a1bcfa8fc8577e",
+    "sha256": "f6473a10d474cce3846b0802edca5bc96cc80e1f14125e55e5b460f97871f2ad"
   },
   "dgu": {
-    "version": "0.1.431",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.431.dgu",
-    "size": 5879160,
-    "md5": "8426a3cc4f808f6251c70c332302a100",
-    "sha256": "554d4626bbb75900a75382df6c311ed619b9847a417113d8a942c467c8778883"
+    "version": "0.1.432",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.432.dgu",
+    "size": 5879208,
+    "md5": "687294790b96cf4a1b56c5c8a095a772",
+    "sha256": "c4bbb1bc596cc2a9202bf2b72e44f00dccded4f2d141cdbddfc8b8012aab22a2"
   }
 }
