@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.151",
+      "firmware_version": "2.0.0.151",
+      "filesystem_version": "2.0.0.151",
+      "date": "2026-12-05T10:53:24+00:00",
+      "title": "Nazwy aktywnych efektów w języku urządzenia",
+      "changes": [
+        "API scen zwraca activeEffectName i lang zgodnie z językiem ustawionym w digiLed, korzystając z istniejących plików językowych portalu.",
+        "Nazwa uwzględnia bieżącą fazę START/RUN/STOP, efekty tymczasowe i wyłączoną scenę; techniczne nazwy API pozostają zgodne."
+      ]
+    },
+    {
       "version": "2.0.0.150",
       "firmware_version": "2.0.0.150",
       "filesystem_version": "2.0.0.150",
