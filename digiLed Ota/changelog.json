@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.152",
+      "firmware_version": "2.0.0.152",
+      "filesystem_version": "2.0.0.152",
+      "date": "2026-12-06T23:00:38+00:00",
+      "title": "Poprawka wyboru efektu Demo przez Home Assistant",
+      "changes": [
+        "Naprawiono walidację identyfikatorów efektów HTTP: efekt Demo – Ślepy Los o ID 256 można wybrać z Home Assistant i pozostałych integracji HTTP."
+      ]
+    },
+    {
       "version": "2.0.0.151",
       "firmware_version": "2.0.0.151",
       "filesystem_version": "2.0.0.151",

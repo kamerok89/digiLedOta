@@ -1,44 +1,43 @@
 {
   "product": "digiled-xiao-esp32s3",
   "channel": "stable",
-  "version": "2.0.0.151",
+  "version": "2.0.0.152",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_4m_config_16mb",
-  "firmware_version": "2.0.0.151",
-  "filesystem_version": "2.0.0.151",
-  "notes": "Nazwy aktywnych efektów w języku urządzenia",
+  "firmware_version": "2.0.0.152",
+  "filesystem_version": "2.0.0.152",
+  "notes": "Poprawka wyboru efektu Demo przez Home Assistant",
   "changes": [
-    "API scen zwraca activeEffectName i lang zgodnie z językiem ustawionym w digiLed, korzystając z istniejących plików językowych portalu.",
-    "Nazwa uwzględnia bieżącą fazę START/RUN/STOP, efekty tymczasowe i wyłączoną scenę; techniczne nazwy API pozostają zgodne."
+    "Naprawiono walidację identyfikatorów efektów HTTP: efekt Demo – Ślepy Los o ID 256 można wybrać z Home Assistant i pozostałych integracji HTTP."
   ],
   "firmware": {
-    "version": "2.0.0.151",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.151.bin",
+    "version": "2.0.0.152",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.152.bin",
     "size": 2005408,
-    "md5": "3D58D0FF660FC4B9685AF81426409B99",
-    "sha256": "45C8F630672A6FE0069979E3E30F63A6BA726AD782847E173B004677771D1FF4"
+    "md5": "243ACC3FB371E69D8244BB07593E685B",
+    "sha256": "CA8A046A4F7C9522B6A7C833A46F217F1DF5D9961E6F6A7B3EED18DAA58FFBBF"
   },
   "littlefs": {
-    "version": "2.0.0.151",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.151.bin",
+    "version": "2.0.0.152",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.152.bin",
     "size": 7340032,
-    "md5": "19B448A14CCE793451F16B246EC62AFC",
-    "sha256": "78CEB234EF93E4274BAEB53CE12987BCF3997A9E497CC061A0A8F0C4F2B72D0F"
+    "md5": "B9E8F87475CB49AAB224DFA52E6D5074",
+    "sha256": "D8BE281B8D3600AEE7913E788F093E30045C9E46A2BAA7A8DD1D111FFDE11310"
   },
   "filesystem": {
-    "version": "2.0.0.151",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.151.bin",
+    "version": "2.0.0.152",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.152.bin",
     "size": 7340032,
-    "md5": "19B448A14CCE793451F16B246EC62AFC",
-    "sha256": "78CEB234EF93E4274BAEB53CE12987BCF3997A9E497CC061A0A8F0C4F2B72D0F"
+    "md5": "B9E8F87475CB49AAB224DFA52E6D5074",
+    "sha256": "D8BE281B8D3600AEE7913E788F093E30045C9E46A2BAA7A8DD1D111FFDE11310"
   },
   "dgu": {
-    "version": "2.0.0.151",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.151.dgu",
+    "version": "2.0.0.152",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.152.dgu",
     "size": 9345897,
-    "md5": "960282B814D18ED291195AA2B2185B64",
-    "sha256": "69E17DFE58E02A5753761D27DF00B070073A1A9B5534BEF7A08D4A25AB3C4EFA"
+    "md5": "D25ED37AE22D9B2B089D00986A94B538",
+    "sha256": "201F4910B314A2BCD0DF5AD6A5D4FDF872B496E7D3FFF059DFA71966305F45E9"
   },
-  "build_time": "2026-12-05T10:53:24+00:00",
+  "build_time": "2026-12-06T23:00:38+00:00",
   "changelog_url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/changelog.json"
 }
