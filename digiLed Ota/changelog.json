@@ -1,6 +1,19 @@
 {
   "releases": [
     {
+      "version": "2.0.0.154",
+      "firmware_version": "2.0.0.154",
+      "filesystem_version": "2.0.0.154",
+      "date": "2026-12-09T22:24:23+00:00",
+      "title": "Automatyczne wykrywanie modułów LED RS485",
+      "changes": [
+        "Dodano ikonę U+E8CE i ujednolicono nagłówek panelu wyjścia LED z pozostałymi ustawieniami.",
+        "Wprowadzono protokół DLED/2: wykrywanie bez zworek, ośmiocyfrowe numery seryjne, okna odpowiedzi i przeszukiwanie prefiksów z obsługą kolizji.",
+        "Dodano listę wielu odbiorników, postęp i przerywanie skanu oraz konfigurację zakresu lub całej klatki z potwierdzeniem zapisu.",
+        "Przerwa między klatkami uwzględnia cały obraz dla nieskonfigurowanych modułów. Obsługa wymaga przyszłego firmware odbiorników DLED/2."
+      ]
+    },
+    {
       "version": "2.0.0.153",
       "firmware_version": "2.0.0.153",
       "filesystem_version": "2.0.0.153",
