@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.153",
+      "firmware_version": "2.0.0.153",
+      "filesystem_version": "2.0.0.153",
+      "date": "2026-12-09T21:42:10+00:00",
+      "title": "Moduły LED przez wspólne złącze RS485",
+      "changes": [
+        "Dodano wybór wyjścia LED GPIO lub RS485 oraz wyłączne przełączanie złącza między modułami LED, TF-Bus i Modbus RTU.",
+        "Dodano nadajnik pełnych klatek RGB DLED/1 z CRC-16, regulacją prędkości i FPS oraz przerwą na sterowanie lokalnymi diodami.",
+        "Dodano konfigurację zakresów odbiorników, wykrywanie modułu ze zworką i zapis wymagający potwierdzenia odbiornika; obsługa wymaga przyszłego zgodnego firmware modułów."
+      ]
+    },
+    {
       "version": "2.0.0.152",
       "firmware_version": "2.0.0.152",
       "filesystem_version": "2.0.0.152",
