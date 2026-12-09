@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.155",
+      "firmware_version": "2.0.0.155",
+      "filesystem_version": "2.0.0.155",
+      "date": "2026-12-09T23:13:31+00:00",
+      "title": "Fabryczne identyfikatory odbiorników digiLed Pixel",
+      "changes": [
+        "Wprowadzono DLED/3 z pełnym 80-bitowym identyfikatorem fabrycznym ATtiny1614 zamiast ręcznie nadawanego numeru.",
+        "Portal pokazuje bezstratny 25-cyfrowy numer seryjny; discovery rozstrzyga wszystkie bajty UID i obsługuje wspólny firmware dla wszystkich odbiorników.",
+        "Dostosowano konfigurację i potwierdzanie zapisu do firmware digiLed Pixel. Wymagany odbiornik zgodny z DLED/3."
+      ]
+    },
+    {
       "version": "2.0.0.154",
       "firmware_version": "2.0.0.154",
       "filesystem_version": "2.0.0.154",
