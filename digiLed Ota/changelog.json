@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.159",
+      "firmware_version": "2.0.0.159",
+      "filesystem_version": "2.0.0.159",
+      "date": "2026-12-10T22:58:51+00:00",
+      "title": "Nowy przycisk wykrywania modułów",
+      "changes": [
+        "Przycisk Wykryj moduły otrzymał ikonę U+E62A i niebieski wygląd zgodny z przyciskiem dodawania pilota.",
+        "Opis wykrywania skrócono do prostego zdania o wyszukiwaniu modułów i przypisywaniu diod."
+      ]
+    },
+    {
       "version": "2.0.0.158",
       "firmware_version": "2.0.0.158",
       "filesystem_version": "2.0.0.158",
