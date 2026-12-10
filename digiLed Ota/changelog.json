@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.156",
+      "firmware_version": "2.0.0.156",
+      "filesystem_version": "2.0.0.156",
+      "date": "2026-12-10T22:26:17+00:00",
+      "title": "Lista modułów LED RS485 i nowe okna konfiguracji",
+      "changes": [
+        "Wykrywanie modułów w osobnym oknie z postępem i listą odpowiedzi; automatyczne zamknięcie po zakończeniu.",
+        "Tabela modułów z numerem seryjnym, adresem, zakresem LED, timeoutem, odwróceniem, wygaszaniem i statusem ostatniego wykrywania.",
+        "Konfiguracja odbiornika otwierana z wiersza tabeli; kompaktowy pasek stanu nadajnika oraz układ dostosowany do telefonu i obu motywów."
+      ]
+    },
+    {
       "version": "2.0.0.155",
       "firmware_version": "2.0.0.155",
       "filesystem_version": "2.0.0.155",
