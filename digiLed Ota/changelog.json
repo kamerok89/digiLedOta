@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.158",
+      "firmware_version": "2.0.0.158",
+      "filesystem_version": "2.0.0.158",
+      "date": "2026-12-10T22:48:41+00:00",
+      "title": "Kompaktowa lista modułów i podsumowanie wykrywania",
+      "changes": [
+        "Okno wykrywania pozostaje otwarte po zakończeniu, pokazuje listę i łączną liczbę modułów oraz przycisk Zamknij.",
+        "Zagęszczono tabelę modułów: mniejsze odstępy, niższe wiersze i węższe kolumny.",
+        "Konfiguracja i usuwanie wpisu mają ikony U+E713 i U+E74D umieszczone obok siebie, z opisami i etykietami dostępności."
+      ]
+    },
+    {
       "version": "2.0.0.157",
       "firmware_version": "2.0.0.157",
       "filesystem_version": "2.0.0.157",
