@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.163",
+      "firmware_version": "2.0.0.163",
+      "filesystem_version": "2.0.0.163",
+      "date": "2026-12-11T20:40:58+00:00",
+      "title": "Identyfikacja modułów LED i spójne chevrony",
+      "changes": [
+        "Nowy przycisk identyfikacji U+E781 przed ustawieniami modułu uruchamia trzysekundowe miganie kontrolki i taśmy na odbiornikach Pixel 0.3.0.",
+        "Identyfikacja jest adresowana pełnym numerem seryjnym i nie zmienia zapisanej konfiguracji; starsze odbiorniki mają nieaktywny przycisk.",
+        "Chevrony rozwijania modułów mają ten sam wygląd co nagłówki portalu."
+      ]
+    },
+    {
       "version": "2.0.0.162",
       "firmware_version": "2.0.0.162",
       "filesystem_version": "2.0.0.162",
