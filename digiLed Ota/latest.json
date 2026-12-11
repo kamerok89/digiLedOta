@@ -1,45 +1,45 @@
 {
   "product": "digiled-xiao-esp32s3",
   "channel": "stable",
-  "version": "2.0.0.163",
+  "version": "2.0.0.164",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_4m_config_16mb",
-  "firmware_version": "2.0.0.163",
-  "filesystem_version": "2.0.0.163",
-  "notes": "Identyfikacja modułów LED i spójne chevrony",
+  "firmware_version": "2.0.0.164",
+  "filesystem_version": "2.0.0.164",
+  "notes": "Aktualizacja modułów Pixel przez RS485",
   "changes": [
-    "Nowy przycisk identyfikacji U+E781 przed ustawieniami modułu uruchamia trzysekundowe miganie kontrolki i taśmy na odbiornikach Pixel 0.3.0.",
-    "Identyfikacja jest adresowana pełnym numerem seryjnym i nie zmienia zapisanej konfiguracji; starsze odbiorniki mają nieaktywny przycisk.",
-    "Chevrony rozwijania modułów mają ten sam wygląd co nagłówki portalu."
+    "Portal przyjmuje pakiety .pxu dla odbiorników z bootloaderem, pokazuje postęp, weryfikację i umożliwia ponowne wgranie po błędzie.",
+    "Aktualizacje są adresowane pełnym UID, dzielone na potwierdzane strony i sprawdzane CRC32 przed uruchomieniem programu.",
+    "Obsługa wykrywania modułu w trybie odzyskiwania po zaniku zasilania; pierwsza instalacja bootloadera wymaga Nano UPDI i instalatora Pixel 0.4.0."
   ],
   "firmware": {
-    "version": "2.0.0.163",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.163.bin",
-    "size": 2037632,
-    "md5": "DB0057E59E95078FD9C70C8A9308ACC4",
-    "sha256": "9B771A65CD9B2933E8E34621A1CD51EEDE0C0788AAC73AB9CCD549784F0B2999"
+    "version": "2.0.0.164",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.164.bin",
+    "size": 2041648,
+    "md5": "50E5A9D67CF1F0894D2C845913ABD261",
+    "sha256": "3A55CDB7333FB666B6AEB7C9E012B35D843A974D6112617A20433B317B5475E1"
   },
   "littlefs": {
-    "version": "2.0.0.163",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.163.bin",
+    "version": "2.0.0.164",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.164.bin",
     "size": 7340032,
-    "md5": "FAFDF58F7A2FA41B4DF32C2F939C3329",
-    "sha256": "4F730E531C7F720419ED74293EA1B90EA6166C53D0AE2ECEBD090D6204CCA828"
+    "md5": "1BA0578C33911CA3A16E9466FCB47C56",
+    "sha256": "D966C8944BB370CDF9243F185ECDB3EFC5648A3DF1FB1F1673A99044811690BB"
   },
   "filesystem": {
-    "version": "2.0.0.163",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.163.bin",
+    "version": "2.0.0.164",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.164.bin",
     "size": 7340032,
-    "md5": "FAFDF58F7A2FA41B4DF32C2F939C3329",
-    "sha256": "4F730E531C7F720419ED74293EA1B90EA6166C53D0AE2ECEBD090D6204CCA828"
+    "md5": "1BA0578C33911CA3A16E9466FCB47C56",
+    "sha256": "D966C8944BB370CDF9243F185ECDB3EFC5648A3DF1FB1F1673A99044811690BB"
   },
   "dgu": {
-    "version": "2.0.0.163",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.163.dgu",
-    "size": 9378121,
-    "md5": "BC2094A65151573FA2CFDA0364FDA089",
-    "sha256": "3BF5B509888F5023B70797D9C71421CFEF8E80DBA147183B7AE1D82A50FF6BC9"
+    "version": "2.0.0.164",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.164.dgu",
+    "size": 9382137,
+    "md5": "6B10D4286931365893EA9E197E94A960",
+    "sha256": "6D6ACBFC6A9B459D4FE63B031C23FD666AC2B5641A8F987D369E1D6E8CE241DE"
   },
-  "build_time": "2026-12-11T20:40:58+00:00",
+  "build_time": "2026-12-11T21:20:32+00:00",
   "changelog_url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/changelog.json"
 }

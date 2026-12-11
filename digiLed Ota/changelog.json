@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.164",
+      "firmware_version": "2.0.0.164",
+      "filesystem_version": "2.0.0.164",
+      "date": "2026-12-11T21:20:32+00:00",
+      "title": "Aktualizacja modułów Pixel przez RS485",
+      "changes": [
+        "Portal przyjmuje pakiety .pxu dla odbiorników z bootloaderem, pokazuje postęp, weryfikację i umożliwia ponowne wgranie po błędzie.",
+        "Aktualizacje są adresowane pełnym UID, dzielone na potwierdzane strony i sprawdzane CRC32 przed uruchomieniem programu.",
+        "Obsługa wykrywania modułu w trybie odzyskiwania po zaniku zasilania; pierwsza instalacja bootloadera wymaga Nano UPDI i instalatora Pixel 0.4.0."
+      ]
+    },
+    {
       "version": "2.0.0.163",
       "firmware_version": "2.0.0.163",
       "filesystem_version": "2.0.0.163",
