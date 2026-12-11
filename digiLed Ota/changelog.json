@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.160",
+      "firmware_version": "2.0.0.160",
+      "filesystem_version": "2.0.0.160",
+      "date": "2026-12-11T18:24:19+00:00",
+      "title": "Stabilne otwieranie portalu po uruchomieniu urządzenia",
+      "changes": [
+        "Bufory portalu i większe alokacje korzystają z PSRAM, pozostawiając pamięć wewnętrzną dla Wi-Fi i stosu TCP/IP.",
+        "Ograniczono rezerwację stosu serwera HTTP do 8 KB; polecenie status pokazuje zapas pamięci wewnętrznej i stosu HTTP."
+      ]
+    },
+    {
       "version": "2.0.0.159",
       "firmware_version": "2.0.0.159",
       "filesystem_version": "2.0.0.159",
