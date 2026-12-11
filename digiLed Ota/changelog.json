@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.162",
+      "firmware_version": "2.0.0.162",
+      "filesystem_version": "2.0.0.162",
+      "date": "2026-12-11T18:59:14+00:00",
+      "title": "Wersja firmware i szczegóły modułów LED",
+      "changes": [
+        "Odczyt wersji firmware, modelu mikrokontrolera, płytki, prędkości i zegara z nowych odbiorników digiLed Pixel 0.2.0.",
+        "Kliknięcie modułu rozwija szczegóły w wynikach wykrywania i tabeli, a wersja jest widoczna również przy numerze seryjnym w konfiguracji.",
+        "Zachowano obsługę starszych odbiorników bez rozszerzonych informacji; ich wersja nie jest zgadywana."
+      ]
+    },
+    {
       "version": "2.0.0.161",
       "firmware_version": "2.0.0.161",
       "filesystem_version": "2.0.0.161",
