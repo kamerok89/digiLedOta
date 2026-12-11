@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.161",
+      "firmware_version": "2.0.0.161",
+      "filesystem_version": "2.0.0.161",
+      "date": "2026-12-11T18:42:04+00:00",
+      "title": "Nowy układ konfiguracji modułu LED",
+      "changes": [
+        "Numer seryjny pokazany jako informacja, pola adres i timeout oraz indeks i liczba LED ułożone parami.",
+        "Trzy opcje odbiornika mają przełączniki; tryb całej klatki blokuje i wyszarza pola zakresu.",
+        "Liczbę LED można ustawić do pojemności odbiornika, a wymagany limit magistrali jest podnoszony automatycznie przy zapisie."
+      ]
+    },
+    {
       "version": "2.0.0.160",
       "firmware_version": "2.0.0.160",
       "filesystem_version": "2.0.0.160",
