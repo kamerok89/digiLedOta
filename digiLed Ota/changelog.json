@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.172",
+      "firmware_version": "2.0.0.172",
+      "filesystem_version": "2.0.0.172",
+      "date": "2026-12-12T18:53:52+00:00",
+      "title": "Spójna typografia zakładek magistrali",
+      "changes": [
+        "Ujednolicono czcionkę zakładek Magistrala i Digi-Bus z pozostałymi zakładkami Integracji."
+      ]
+    },
+    {
       "version": "2.0.0.171",
       "firmware_version": "2.0.0.171",
       "filesystem_version": "2.0.0.171",
