@@ -1,6 +1,19 @@
 {
   "releases": [
     {
+      "version": "2.0.0.176",
+      "firmware_version": "2.0.0.176",
+      "filesystem_version": "2.0.0.176",
+      "date": "2026-12-12T19:46:12+00:00",
+      "title": "Digi-Bus: menu modułów i czytelne wyniki wykrywania",
+      "changes": [
+        "Zastąpiono przyciski modułu kompaktowym menu Opcje: identyfikacja, konfiguracja, aktualizacja, ustawienia fabryczne i usunięcie wpisu.",
+        "Ujednolicono okno aktualizacji modułu ze stylem ustawień Digi-Bus oraz dodano potwierdzenie przywracania ustawień domyślnych.",
+        "Dodano wyróżnione komunikaty wyników skanowania i diagnostykę rzeczywistych powodów niepełnego wykrywania, bez przypisywania niepotwierdzonych przyczyn.",
+        "Poprawiono przypisywanie prawidłowych odpowiedzi discovery do identyfikatorów modułów niezależnie od opóźnień odczytu UART."
+      ]
+    },
+    {
       "version": "2.0.0.175",
       "firmware_version": "2.0.0.175",
       "filesystem_version": "2.0.0.175",
