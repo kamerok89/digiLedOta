@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.169",
+      "firmware_version": "2.0.0.169",
+      "filesystem_version": "2.0.0.169",
+      "date": "2026-12-12T17:35:42+00:00",
+      "title": "Magistrala RS485 w Integracjach",
+      "changes": [
+        "Dodano zakładkę Magistrala z wyborem TF-Bus, Modbus i Digi-Bus oraz opisami zastosowań.",
+        "Zakładki protokołów dopasowują się do wybranej magistrali; ustawienia i moduły LED przeniesiono do Digi-Bus."
+      ]
+    },
+    {
       "version": "2.0.0.168",
       "firmware_version": "2.0.0.168",
       "filesystem_version": "2.0.0.168",
