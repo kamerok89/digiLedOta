@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.179",
+      "firmware_version": "2.0.0.179",
+      "filesystem_version": "2.0.0.179",
+      "date": "2026-12-12T21:03:01+00:00",
+      "title": "Digi-Bus: własna kolejność modułów",
+      "changes": [
+        "Dodano uchwyty do przeciągania modułów na liście oraz zmianę kolejności strzałkami klawiatury.",
+        "Kolejność wyświetlania jest zapisywana w digiLed i zachowywana po odświeżeniu, restarcie oraz ponownym wykrywaniu modułów.",
+        "Zmiana kolejności nie modyfikuje adresów modułów ani ich zakresów LED; błąd zapisu pozostawia poprzedni układ listy."
+      ]
+    },
+    {
       "version": "2.0.0.178",
       "firmware_version": "2.0.0.178",
       "filesystem_version": "2.0.0.178",
