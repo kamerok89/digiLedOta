@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.175",
+      "firmware_version": "2.0.0.175",
+      "filesystem_version": "2.0.0.175",
+      "date": "2026-12-12T19:10:46+00:00",
+      "title": "Podświetlenie ustawień Digi-Bus",
+      "changes": [
+        "Dodano wyraźne podświetlenie przycisku ustawień Digi-Bus po najechaniu i przy wyborze klawiaturą w obu motywach."
+      ]
+    },
+    {
       "version": "2.0.0.174",
       "firmware_version": "2.0.0.174",
       "filesystem_version": "2.0.0.174",
