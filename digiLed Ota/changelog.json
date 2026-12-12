@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.183",
+      "firmware_version": "2.0.0.183",
+      "filesystem_version": "2.0.0.183",
+      "date": "2026-12-12T22:41:04+00:00",
+      "title": "Digi-Bus: rozwijane szczegóły magistrali",
+      "changes": [
+        "Dodano chevron po prawej stronie paska statusu, rozwijający panel diagnostyczny w stylu MiLight.",
+        "Panel prezentuje stan i prędkość magistrali, moduły na liście, aktywne identyfikacje, błędy, liczbę klatek, czas transmisji, przerwę między klatkami i zapytania skanowania.",
+        "Dostosowano szczegóły statusu do jasnego i ciemnego motywu, wąskich ekranów oraz obsługi klawiaturą."
+      ]
+    },
+    {
       "version": "2.0.0.182",
       "firmware_version": "2.0.0.182",
       "filesystem_version": "2.0.0.182",
