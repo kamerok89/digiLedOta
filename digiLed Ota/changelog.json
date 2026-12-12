@@ -1,6 +1,19 @@
 {
   "releases": [
     {
+      "version": "2.0.0.182",
+      "firmware_version": "2.0.0.182",
+      "filesystem_version": "2.0.0.182",
+      "date": "2026-12-12T22:21:42+00:00",
+      "title": "Digi-Bus: aktualne dane modułów bez starych trybów identyfikacji",
+      "changes": [
+        "Poprawiono wspólną przyczynę starej wersji firmware i czasowej identyfikacji: portal odczytuje bieżące dane modułów oraz zapisuje ich wersje i możliwości w digiLed.",
+        "Informacje odświeżają się po aktualizacji modułu, ponownym otwarciu portalu i wykryciu restartu digiLed.",
+        "Usunięto 3-sekundowy tryb identyfikacji oraz wybieranie go na podstawie starych danych; wymagane jest jawne włączenie lub wyłączenie i aktualne możliwości modułu.",
+        "Usunięto obsługę skróconych identyfikatorów oraz dawnych odpowiedzi discovery bez informacji o firmware."
+      ]
+    },
+    {
       "version": "2.0.0.181",
       "firmware_version": "2.0.0.181",
       "filesystem_version": "2.0.0.181",
