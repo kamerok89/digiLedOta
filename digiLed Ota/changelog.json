@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.171",
+      "firmware_version": "2.0.0.171",
+      "filesystem_version": "2.0.0.171",
+      "date": "2026-12-12T18:47:56+00:00",
+      "title": "Poprawka resetu podczas zapisu magistrali",
+      "changes": [
+        "Bufor odczytywany przez przerwanie RMT taśmy LED jest przechowywany w wewnętrznym RAM, aby zapis ustawień do Flash nie powodował awarii pamięci podręcznej."
+      ]
+    },
+    {
       "version": "2.0.0.170",
       "firmware_version": "2.0.0.170",
       "filesystem_version": "2.0.0.170",
