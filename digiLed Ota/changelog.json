@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.170",
+      "firmware_version": "2.0.0.170",
+      "filesystem_version": "2.0.0.170",
+      "date": "2026-12-12T17:51:48+00:00",
+      "title": "Bezpieczne przełączanie magistrali RS485",
+      "changes": [
+        "Przełączanie TF-Bus, Modbus i Digi-Bus odbywa się pomiędzy cyklami komunikacji, bez zamykania portu UART podczas odczytu."
+      ]
+    },
+    {
       "version": "2.0.0.169",
       "firmware_version": "2.0.0.169",
       "filesystem_version": "2.0.0.169",
