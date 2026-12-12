@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.174",
+      "firmware_version": "2.0.0.174",
+      "filesystem_version": "2.0.0.174",
+      "date": "2026-12-12T19:08:59+00:00",
+      "title": "Niezależna zakładka Modbus TCP",
+      "changes": [
+        "Modbus TCP pozostaje dostępny niezależnie od protokołu wybranego dla magistrali RS485."
+      ]
+    },
+    {
       "version": "2.0.0.173",
       "firmware_version": "2.0.0.173",
       "filesystem_version": "2.0.0.173",
