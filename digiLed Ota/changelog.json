@@ -1,6 +1,19 @@
 {
   "releases": [
     {
+      "version": "2.0.0.177",
+      "firmware_version": "2.0.0.177",
+      "filesystem_version": "2.0.0.177",
+      "date": "2026-12-12T20:15:22+00:00",
+      "title": "Digi-Bus: usuwanie modułów i postęp aktualizacji",
+      "changes": [
+        "Dodano procent aktualizacji oraz licznik zapisanych danych modułu.",
+        "Umożliwiono usuwanie modułów zarówno z zapisanej konfiguracji, jak i z bieżących wyników wykrywania.",
+        "Poprawiono widoczność chevrona menu Opcje w jasnym motywie.",
+        "Skrócono opis potwierdzenia przywracania ustawień fabrycznych modułu."
+      ]
+    },
+    {
       "version": "2.0.0.176",
       "firmware_version": "2.0.0.176",
       "filesystem_version": "2.0.0.176",

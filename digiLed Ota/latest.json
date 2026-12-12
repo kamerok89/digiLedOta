@@ -1,46 +1,46 @@
 {
   "product": "digiled-xiao-esp32s3",
   "channel": "stable",
-  "version": "2.0.0.176",
+  "version": "2.0.0.177",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_4m_config_16mb",
-  "firmware_version": "2.0.0.176",
-  "filesystem_version": "2.0.0.176",
-  "notes": "Digi-Bus: menu modułów i czytelne wyniki wykrywania",
+  "firmware_version": "2.0.0.177",
+  "filesystem_version": "2.0.0.177",
+  "notes": "Digi-Bus: usuwanie modułów i postęp aktualizacji",
   "changes": [
-    "Zastąpiono przyciski modułu kompaktowym menu Opcje: identyfikacja, konfiguracja, aktualizacja, ustawienia fabryczne i usunięcie wpisu.",
-    "Ujednolicono okno aktualizacji modułu ze stylem ustawień Digi-Bus oraz dodano potwierdzenie przywracania ustawień domyślnych.",
-    "Dodano wyróżnione komunikaty wyników skanowania i diagnostykę rzeczywistych powodów niepełnego wykrywania, bez przypisywania niepotwierdzonych przyczyn.",
-    "Poprawiono przypisywanie prawidłowych odpowiedzi discovery do identyfikatorów modułów niezależnie od opóźnień odczytu UART."
+    "Dodano procent aktualizacji oraz licznik zapisanych danych modułu.",
+    "Umożliwiono usuwanie modułów zarówno z zapisanej konfiguracji, jak i z bieżących wyników wykrywania.",
+    "Poprawiono widoczność chevrona menu Opcje w jasnym motywie.",
+    "Skrócono opis potwierdzenia przywracania ustawień fabrycznych modułu."
   ],
   "firmware": {
-    "version": "2.0.0.176",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.176.bin",
+    "version": "2.0.0.177",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.177.bin",
     "size": 2043008,
-    "md5": "4E6CBF4F41D3BF83E9C4974816C3CB0F",
-    "sha256": "CF87B28381DDA1A64DC2FDEF3113431ED4E24379CDDC00BA15C2AB05A197CC00"
+    "md5": "EC86C99106DEAA0A6D8E52133E20A356",
+    "sha256": "92AFB537461DED45442DFAFFD5859D826E330BBBD66CA94EB07BF3C844DFF1A5"
   },
   "littlefs": {
-    "version": "2.0.0.176",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.176.bin",
+    "version": "2.0.0.177",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.177.bin",
     "size": 7340032,
-    "md5": "7E1BFD3D3C71899C4E25D1EDDC2B51B6",
-    "sha256": "0C77B40190D8A8516F3B6EF5A2D3413C2083A62377E53F6D301DED1C95C5AD36"
+    "md5": "F2761AE02E1C7B9B715EF7053D9D76D5",
+    "sha256": "44FE9A1CA6C33FA044B150AA18B82DAB22F9FB51F6537CF9867422750E5EAD7B"
   },
   "filesystem": {
-    "version": "2.0.0.176",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.176.bin",
+    "version": "2.0.0.177",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.177.bin",
     "size": 7340032,
-    "md5": "7E1BFD3D3C71899C4E25D1EDDC2B51B6",
-    "sha256": "0C77B40190D8A8516F3B6EF5A2D3413C2083A62377E53F6D301DED1C95C5AD36"
+    "md5": "F2761AE02E1C7B9B715EF7053D9D76D5",
+    "sha256": "44FE9A1CA6C33FA044B150AA18B82DAB22F9FB51F6537CF9867422750E5EAD7B"
   },
   "dgu": {
-    "version": "2.0.0.176",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.176.dgu",
+    "version": "2.0.0.177",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.177.dgu",
     "size": 9383497,
-    "md5": "08ED1EFC803E594FE838CAE176D987B3",
-    "sha256": "317EA990171E43B8B2209739224450E165C424A146E7C8869324D3CD62C507D1"
+    "md5": "A9AF5B33A3E587F0FAF3FDF92D7C6726",
+    "sha256": "B9457BCFADB2428CA332DB4BD345CF2D3AF40868402D0B6CA270126AFA4F0998"
   },
-  "build_time": "2026-12-12T19:46:12+00:00",
+  "build_time": "2026-12-12T20:15:22+00:00",
   "changelog_url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/changelog.json"
 }
