@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.165",
+      "firmware_version": "2.0.0.165",
+      "filesystem_version": "2.0.0.165",
+      "date": "2026-12-12T16:47:06+00:00",
+      "title": "Odświeżanie listy modułów LED",
+      "changes": [
+        "Przycisk Odśwież w podsumowaniu wykrywania modułów LED umożliwia ponowienie skanowania bez zamykania okna."
+      ]
+    },
+    {
       "version": "2.0.0.164",
       "firmware_version": "2.0.0.164",
       "filesystem_version": "2.0.0.164",
