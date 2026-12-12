@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.178",
+      "firmware_version": "2.0.0.178",
+      "filesystem_version": "2.0.0.178",
+      "date": "2026-12-12T20:24:29+00:00",
+      "title": "Digi-Bus: potwierdzenie usuwania modułu",
+      "changes": [
+        "Dodano modal potwierdzenia usunięcia modułu z przyciskami Usuń i Anuluj, zgodny ze stylem potwierdzenia ustawień fabrycznych.",
+        "Anulowanie lub naciśnięcie Escape pozostawia moduł na liście i zachowuje jego zapis w konfiguracji."
+      ]
+    },
+    {
       "version": "2.0.0.177",
       "firmware_version": "2.0.0.177",
       "filesystem_version": "2.0.0.177",
