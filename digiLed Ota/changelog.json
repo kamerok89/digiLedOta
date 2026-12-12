@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.180",
+      "firmware_version": "2.0.0.180",
+      "filesystem_version": "2.0.0.180",
+      "date": "2026-12-12T21:46:40+00:00",
+      "title": "Digi-Bus: zielona identyfikacja do ręcznego wyłączenia",
+      "changes": [
+        "Dodano przełączaną identyfikację modułów Pixel 0.5.0: spokojne zielone pulsowanie taśmy i żółtej diody, podtrzymywane przez digiLed do ręcznego wyłączenia.",
+        "Aktywna identyfikacja pokazuje ikonę zakończenia U+ED1A i delikatne pulsowanie wiersza modułu.",
+        "Podtrzymanie identyfikacji wygasa po utracie odpowiedzi modułu lub restarcie digiLed; starsze moduły zachowują dotychczasową identyfikację czasową."
+      ]
+    },
+    {
       "version": "2.0.0.179",
       "firmware_version": "2.0.0.179",
       "filesystem_version": "2.0.0.179",
