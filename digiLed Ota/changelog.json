@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.197",
+      "firmware_version": "2.0.0.197",
+      "filesystem_version": "2.0.0.197",
+      "date": "2026-12-13T14:09:59+00:00",
+      "title": "Jednolity wygląd numerów seryjnych modułów",
+      "changes": [
+        "Ujednolicono czytelny wygląd numerów seryjnych w podsumowaniu wykrywania i oknach konfiguracji oraz aktualizacji modułu: Consolas 11 px, bez pogrubienia i cienia."
+      ]
+    },
+    {
       "version": "2.0.0.196",
       "firmware_version": "2.0.0.196",
       "filesystem_version": "2.0.0.196",
