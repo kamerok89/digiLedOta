@@ -1,33 +1,32 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.443",
+  "version": "0.1.444",
   "hardware": "SEEED_XIAO_ESP32S3_8MB",
   "partition_scheme": "ota_littlefs_8mb",
-  "notes": "Płynne sterowanie Neo podczas odczytów w tle",
+  "notes": "Synchronizacja obsługi nazw modułów radiowych",
   "changes": [
-    "Odczyty w tle nie wyszarzają sterowania. Blokada następuje dopiero po trzech kolejnych próbach bez odpowiedzi Neo.",
-    "Polecenia użytkownika mają pierwszeństwo przed odświeżaniem, a szybkie zmiany suwaków zachowują ostatnią wartość."
+    "Wspólny silnik digiLed Radio obsługuje aktualizowanie nazwy Neo bez restartu po zapisaniu lokalizacji urządzenia."
   ],
   "firmware": {
-    "version": "0.1.443",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.443.bin",
-    "size": 1714848,
-    "md5": "37f55d96cb0fff061b59f1daea8cbd09",
-    "sha256": "b6dd36d2a1959633a496bf2267c9ca0a606da3e7768d3a0d2799a08889c34a41"
+    "version": "0.1.444",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.444.bin",
+    "size": 1714912,
+    "md5": "c8fbc0d03171bdad8300e75bc8b9def8",
+    "sha256": "1405f48c32ccb0ef68821a0290bd6471f36010b90541e979c4bae99f36508d28"
   },
   "littlefs": {
-    "version": "0.1.443",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.443.bin",
+    "version": "0.1.444",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.444.bin",
     "size": 4194304,
-    "md5": "eda433da45a29e18e1d593247ecc970e",
-    "sha256": "5120c5284668a92537f88a4d7b3fdf6a5ab3d1aa3ef9fe17e6dca8049950671e"
+    "md5": "493260be724ad543468d9762a9aa0d32",
+    "sha256": "5fb50e646cdc0844f37c2e495d97c3b82220e34f9d8f9074251fbea4c7e5d58a"
   },
   "dgu": {
-    "version": "0.1.443",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.443.dgu",
-    "size": 5909592,
-    "md5": "0bd9501a4da8c5211c0ec656c78ec655",
-    "sha256": "c5e11c7bcfe737511d4f1a25b721864f79b79f2f3948a5389d5dc6e42f348217"
+    "version": "0.1.444",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.444.dgu",
+    "size": 5909656,
+    "md5": "f53433e328e4538374f71140ebfb984a",
+    "sha256": "604931228cbb7705f8ed3d55983e13be824e76d56a6f9c04a7c00053a4e38229"
   }
 }
