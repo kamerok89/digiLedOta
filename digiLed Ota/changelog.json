@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.206",
+      "firmware_version": "2.0.0.206",
+      "filesystem_version": "2.0.0.206",
+      "date": "2026-12-13T22:31:06+00:00",
+      "title": "Aktualizacja nazwy radiowej Neo bez restartu",
+      "changes": [
+        "Zmiana lokalizacji urządzenia od razu aktualizuje nazwę wysyłaną podczas wykrywania przez Gate, bez restartu Neo."
+      ]
+    },
+    {
       "version": "2.0.0.205",
       "firmware_version": "2.0.0.205",
       "filesystem_version": "2.0.0.205",
