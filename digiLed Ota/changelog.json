@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.198",
+      "firmware_version": "2.0.0.198",
+      "filesystem_version": "2.0.0.198",
+      "date": "2026-12-13T20:44:01+00:00",
+      "title": "digiLed Radio: wykrywanie Neo przez nRF24",
+      "changes": [
+        "Dodano wybór standardu MiLight lub digiLed Radio i wspólny protokół wykrywania DR/1 z identyfikatorem modułu oraz metadanymi.",
+        "Neo odpowiada na skanowanie Gate w rozłożonych slotach; zachowano ustawienia pilotów MiLight i dodano stan odbiornika w panelu.",
+        "Pierwszy etap obejmuje wykrywanie modułów. Sterowanie nowym protokołem zostanie dodane w kolejnym etapie."
+      ]
+    },
+    {
       "version": "2.0.0.197",
       "firmware_version": "2.0.0.197",
       "filesystem_version": "2.0.0.197",
