@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.193",
+      "firmware_version": "2.0.0.193",
+      "filesystem_version": "2.0.0.193",
+      "date": "2026-12-13T12:11:10+00:00",
+      "title": "Czytelne podsumowanie aktualizacji modułu",
+      "changes": [
+        "Po udanej aktualizacji modułu porównanie wersji zastępuje napis Zainstalowano z wersją firmware. Znikają wskazówki dotyczące wgrywania, a pojemność i rozmiar pakietu pozostają widoczne."
+      ]
+    },
+    {
       "version": "2.0.0.192",
       "firmware_version": "2.0.0.192",
       "filesystem_version": "2.0.0.192",
