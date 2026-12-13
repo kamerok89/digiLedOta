@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.185",
+      "firmware_version": "2.0.0.185",
+      "filesystem_version": "2.0.0.185",
+      "date": "2026-12-13T02:39:15+00:00",
+      "title": "Digi-Bus: wyłączanie wbudowanej diody statusu",
+      "changes": [
+        "Dodano przełącznik Wbudowana dioda statusu w konfiguracji modułu oraz odczyt i zapis tego ustawienia w odbiorniku.",
+        "Pixel 0.5.2 zapamiętuje ustawienie w EEPROM: wyłączenie obejmuje sygnalizację pracy, braku sygnału i identyfikację, bez wyłączania efektu na taśmie.",
+        "Przygotowano pełne obrazy Pixel 0.5.2 z bootloaderem respektującym ustawienie diody; jego wymiana wymaga jednorazowej instalacji przez UPDI."
+      ]
+    },
+    {
       "version": "2.0.0.184",
       "firmware_version": "2.0.0.184",
       "filesystem_version": "2.0.0.184",
