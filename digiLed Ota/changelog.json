@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.203",
+      "firmware_version": "2.0.0.203",
+      "filesystem_version": "2.0.0.203",
+      "date": "2026-12-13T21:41:39+00:00",
+      "title": "Płynne kolejne zmiany koloru i jasności przez radio",
+      "changes": [
+        "Sterowanie radiowe stosuje lokalny kolor sceny atomowo i potwierdza rzeczywisty zastosowany kolor.",
+        "Zmiana jednej składowej HSV zachowuje pozostałe wartości docelowe, również podczas trwającego przejścia koloru."
+      ]
+    },
+    {
       "version": "2.0.0.202",
       "firmware_version": "2.0.0.202",
       "filesystem_version": "2.0.0.202",
