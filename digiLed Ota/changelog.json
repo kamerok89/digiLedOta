@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.184",
+      "firmware_version": "2.0.0.184",
+      "filesystem_version": "2.0.0.184",
+      "date": "2026-12-13T02:07:10+00:00",
+      "title": "Digi-Bus: pola liczbowe z przyciskami",
+      "changes": [
+        "W konfiguracji modułu dodano przyciski minus i plus do adresu, timeoutu sygnału, indeksu początkowego oraz liczby LED.",
+        "Zachowano ręczne wpisywanie wartości, aktualizację podglądu zakresu i blokowanie pól dla całej klatki; przyciski respektują limity modułu.",
+        "Dostosowano wygląd pól do jasnego i ciemnego motywu oraz ekranów dotykowych."
+      ]
+    },
+    {
       "version": "2.0.0.183",
       "firmware_version": "2.0.0.183",
       "filesystem_version": "2.0.0.183",
