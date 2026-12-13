@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.190",
+      "firmware_version": "2.0.0.190",
+      "filesystem_version": "2.0.0.190",
+      "date": "2026-12-13T11:46:11+00:00",
+      "title": "Animowana ikona aktualizacji modułu",
+      "changes": [
+        "Ikona statusu obraca się podczas wszystkich etapów aktualizacji modułu Digi-Bus i zatrzymuje po zakończeniu lub błędzie. Uwzględniono ograniczenie animacji w ustawieniach systemowych."
+      ]
+    },
+    {
       "version": "2.0.0.189",
       "firmware_version": "2.0.0.189",
       "filesystem_version": "2.0.0.189",
