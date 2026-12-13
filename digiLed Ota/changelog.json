@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.207",
+      "firmware_version": "2.0.0.207",
+      "filesystem_version": "2.0.0.207",
+      "date": "2026-12-13T22:45:19+00:00",
+      "title": "Czytelne statusy modułów radiowych",
+      "changes": [
+        "Status modułu znajduje się przed firmware. Kolorowe oznaczenia Online, Offline, Nieznany i Awaria opisują wynik skanowania lub problem z radiem Gate."
+      ]
+    },
+    {
       "version": "2.0.0.206",
       "firmware_version": "2.0.0.206",
       "filesystem_version": "2.0.0.206",
