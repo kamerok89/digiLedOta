@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.201",
+      "firmware_version": "2.0.0.201",
+      "filesystem_version": "2.0.0.201",
+      "date": "2026-12-13T20:58:05+00:00",
+      "title": "Wyrównanie opcji standardu radiowego w panelu Neo",
+      "changes": [
+        "Poprawiono szerokość pól wyboru MiLight i digiLed Radio oraz wyrównanie opisów w oknie ustawień radia.",
+        "Zachowano przetestowane wykrywanie DR/1, izolację od diagnostyki MiLight i ustawienia zapisane w urządzeniu."
+      ]
+    },
+    {
       "version": "2.0.0.200",
       "firmware_version": "2.0.0.200",
       "filesystem_version": "2.0.0.200",
