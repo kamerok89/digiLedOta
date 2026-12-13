@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.208",
+      "firmware_version": "2.0.0.208",
+      "filesystem_version": "2.0.0.208",
+      "date": "2026-12-13T22:59:03+00:00",
+      "title": "Mini konsola komend radiowych",
+      "changes": [
+        "W oknie sterowania Neo dodano konsolę z godziną wysłania komendy, wynikiem i czasem odpowiedzi radia oraz pełnym czasem żądania z panelu.",
+        "Historia mieści 80 wpisów, umożliwia kopiowanie i czyszczenie oraz osobne wyświetlanie odczytów automatycznych."
+      ]
+    },
+    {
       "version": "2.0.0.207",
       "firmware_version": "2.0.0.207",
       "filesystem_version": "2.0.0.207",
