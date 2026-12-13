@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.200",
+      "firmware_version": "2.0.0.200",
+      "filesystem_version": "2.0.0.200",
+      "date": "2026-12-13T20:52:58+00:00",
+      "title": "Izolacja radia digiLed Radio od diagnostyki MiLight",
+      "changes": [
+        "Diagnostyka oraz odczyt starego statusu MiLight nie przestawiają już nRF24 podczas pracy w standardzie digiLed Radio.",
+        "Zachowano poprawiony panel wyboru standardu, wykrywanie DR/1 i ustawienia radiowe."
+      ]
+    },
+    {
       "version": "2.0.0.199",
       "firmware_version": "2.0.0.199",
       "filesystem_version": "2.0.0.199",
