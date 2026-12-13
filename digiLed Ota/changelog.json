@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.209",
+      "firmware_version": "2.0.0.209",
+      "filesystem_version": "2.0.0.209",
+      "date": "2026-12-13T23:11:43+00:00",
+      "title": "Automatyczna dostępność Neo i niezależna konsola",
+      "changes": [
+        "Gate automatycznie sprawdza dostępność zapisanych Neo. Offline pojawia się po trzech kolejnych brakach odpowiedzi, a poprawna odpowiedź przywraca Online.",
+        "Sterowanie ma pierwszeństwo przed sprawdzaniem w tle. Konsola ma stałą wysokość, automatycznie przewija wpisy i nie przesuwa panelu sterowania."
+      ]
+    },
+    {
       "version": "2.0.0.208",
       "firmware_version": "2.0.0.208",
       "filesystem_version": "2.0.0.208",
