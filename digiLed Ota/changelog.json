@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.192",
+      "firmware_version": "2.0.0.192",
+      "filesystem_version": "2.0.0.192",
+      "date": "2026-12-13T12:08:23+00:00",
+      "title": "Płynny pasek postępu aktualizacji modułów",
+      "changes": [
+        "Pasek aktualizacji modułu płynnie dochodzi do otrzymanego poziomu. Procent i przesłane dane pokazują rzeczywisty postęp bez opóźnienia. Dopracowano oba motywy i ograniczenie animacji."
+      ]
+    },
+    {
       "version": "2.0.0.191",
       "firmware_version": "2.0.0.191",
       "filesystem_version": "2.0.0.191",
