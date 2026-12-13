@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.202",
+      "firmware_version": "2.0.0.202",
+      "filesystem_version": "2.0.0.202",
+      "date": "2026-12-13T21:35:37+00:00",
+      "title": "Sterowanie radiowe scenami i odczyt stanu Neo",
+      "changes": [
+        "Dodano adresowane komendy włączenia i wyłączenia scen oraz zmianę koloru i jasności przez digiLed Radio.",
+        "Neo odsyła rzeczywistą fazę sceny, żądany stan, efektywny kolor, jasność, temperaturę bieli i nazwę sceny.",
+        "Dodano potwierdzenia wykonania, ponawianie utraconych ramek i ochronę przed powtórnym wykonaniem polecenia."
+      ]
+    },
+    {
       "version": "2.0.0.201",
       "firmware_version": "2.0.0.201",
       "filesystem_version": "2.0.0.201",
