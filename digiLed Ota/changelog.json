@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.205",
+      "firmware_version": "2.0.0.205",
+      "filesystem_version": "2.0.0.205",
+      "date": "2026-12-13T22:10:29+00:00",
+      "title": "Sterowanie radiowe bez blokowania odczytami w tle",
+      "changes": [
+        "Cykliczny odczyt stanu nie wyszarza przycisków ani suwaków; sterowanie blokuje się dopiero po trzech kolejnych próbach bez odpowiedzi.",
+        "Polecenia użytkownika mają pierwszeństwo przed kolejnym odświeżeniem, a szybkie zmiany suwaków zachowują ostatnią zadaną wartość."
+      ]
+    },
+    {
       "version": "2.0.0.204",
       "firmware_version": "2.0.0.204",
       "filesystem_version": "2.0.0.204",
