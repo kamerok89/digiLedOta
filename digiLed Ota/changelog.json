@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.189",
+      "firmware_version": "2.0.0.189",
+      "filesystem_version": "2.0.0.189",
+      "date": "2026-12-13T11:38:48+00:00",
+      "title": "Nowy wygląd aktualizacji modułów Digi-Bus",
+      "changes": [
+        "Przebudowano okno aktualizacji modułu: wybór i przeciąganie pliku, porównanie wersji oraz czytelne informacje o pakiecie.",
+        "Postęp pojawia się po rozpoczęciu aktualizacji, a zakończenie wyróżnia komunikat sukcesu. Dopracowano jasny i ciemny motyw oraz układ na telefonie."
+      ]
+    },
+    {
       "version": "2.0.0.188",
       "firmware_version": "2.0.0.188",
       "filesystem_version": "2.0.0.188",
