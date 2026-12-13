@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.188",
+      "firmware_version": "2.0.0.188",
+      "filesystem_version": "2.0.0.188",
+      "date": "2026-12-13T10:37:23+00:00",
+      "title": "Opisy adresu i czasu oczekiwania modułu",
+      "changes": [
+        "Dodano proste objaśnienia adresu modułu i czasu oczekiwania na sygnał w konfiguracji Digi-Bus."
+      ]
+    },
+    {
       "version": "2.0.0.187",
       "firmware_version": "2.0.0.187",
       "filesystem_version": "2.0.0.187",
