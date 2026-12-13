@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.195",
+      "firmware_version": "2.0.0.195",
+      "filesystem_version": "2.0.0.195",
+      "date": "2026-12-13T13:53:49+00:00",
+      "title": "Kompaktowy przycisk opcji modułu",
+      "changes": [
+        "Zastąpiono napis Opcje ikoną U+EDE3 w mniejszym przycisku z podpowiedzią. Zachowano menu akcji i obsługę klawiaturą w obu motywach."
+      ]
+    },
+    {
       "version": "2.0.0.194",
       "firmware_version": "2.0.0.194",
       "filesystem_version": "2.0.0.194",
