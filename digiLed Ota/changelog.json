@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.199",
+      "firmware_version": "2.0.0.199",
+      "filesystem_version": "2.0.0.199",
+      "date": "2026-12-13T20:50:40+00:00",
+      "title": "Dopracowanie panelu digiLed Radio w Neo",
+      "changes": [
+        "Przeniesiono ustawienia radia do właściwej zakładki integracji Radio nRF24 i poprawiono układ wyboru standardu w panelu Neo.",
+        "Zachowano wspólny protokół DR/1 i wykrywanie modułów przez digiLed Gate."
+      ]
+    },
+    {
       "version": "2.0.0.198",
       "firmware_version": "2.0.0.198",
       "filesystem_version": "2.0.0.198",
