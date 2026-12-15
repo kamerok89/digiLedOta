@@ -1,6 +1,20 @@
 {
   "releases": [
     {
+      "version": "2.0.0.210",
+      "firmware_version": "2.0.0.210",
+      "filesystem_version": "2.0.0.210",
+      "date": "2026-12-15T22:23:42+00:00",
+      "title": "digiLed Radio DR/2.2 i Radio First",
+      "changes": [
+        "Szyfrowana komunikacja DR/2.2 i parowanie z zatwierdzaniem kolejnych bramek.",
+        "Radio First uruchamia obsługę nRF24 przed WiFi. Po restarcie urządzenia automatycznie wznawiają synchronizację.",
+        "Zdarzenia, cykliczne potwierdzenia łączności i rewizje stanu pomagają odzyskać pominięte zmiany.",
+        "Neo przekazuje do Gate stan scen, koloru, jasności, bieli, prędkości i schematów.",
+        "Do pracy w DR/2.2 zaktualizuj oba urządzenia. Tryb MiLight działa osobno. Pełna ścieżka Grenton przez TF-BUS bez WiFi czeka na test sprzętowy."
+      ]
+    },
+    {
       "version": "2.0.0.209",
       "firmware_version": "2.0.0.209",
       "filesystem_version": "2.0.0.209",
