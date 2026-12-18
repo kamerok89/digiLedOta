@@ -1,36 +1,34 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.448",
+  "version": "0.1.449",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_littlefs_16mb",
-  "notes": "digiLed Radio DR/2.2 i Radio First",
+  "notes": "Tuya LAN – czujniki obecności i automatyczne sterowanie scenami",
   "changes": [
-    "Szyfrowana komunikacja DR/2.2 i parowanie z zatwierdzaniem kolejnych bramek.",
-    "Radio First uruchamia obsługę nRF24 przed WiFi. Po restarcie urządzenia automatycznie wznawiają synchronizację.",
-    "Zdarzenia, cykliczne potwierdzenia łączności i rewizje stanu pomagają odzyskać pominięte zmiany.",
-    "Panel Gate pozwala sterować scenami, kolorem, jasnością, bielą, prędkościami i schematami Neo.",
-    "Do pracy w DR/2.2 zaktualizuj oba urządzenia. Tryb MiLight działa osobno. Pełna ścieżka Grenton przez TF-BUS bez WiFi czeka na test sprzętowy."
+    "Zakładka Tuya obsługuje do czterech czujników Wi-Fi z protokołem 3.4 i punktami DP 1 oraz 104. Pokazuje obecność i natężenie światła.",
+    "Dla każdego czujnika można wybrać podgląd lub sterowanie sceną pod wskazanym adresem digiLed oraz ustawić próg w luksach.",
+    "Gate sam wznawia połączenie lokalne. Utrata łączności i pierwszy odczyt nie wywołują komend oświetlenia."
   ],
   "firmware": {
-    "version": "0.1.448",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.448.bin",
-    "size": 1767392,
-    "md5": "38739bb9a47c66faef49774d0bde3208",
-    "sha256": "034a40c4acf2645196f9b61af2152272e040415bd8b7966a14930cc3655da1cf"
+    "version": "0.1.449",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.449.bin",
+    "size": 1785040,
+    "md5": "3abf88c5ac61c4ecff13678c432671ff",
+    "sha256": "ecbbb694232360fe21bdbbe3d827210f8eca67f7097d3cf1e453165cc5c85c14"
   },
   "littlefs": {
-    "version": "0.1.448",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.448.bin",
+    "version": "0.1.449",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.449.bin",
     "size": 12582912,
-    "md5": "b4b10cbb3edeec6ce4e1b2bef1d9e024",
-    "sha256": "eb9c04620e10b55eaa48ad271e7626f8996c3fa10adc26d284e8dbf25c3bd78b"
+    "md5": "ecc4323544a3afc616c5e2c59ac86d6a",
+    "sha256": "52b17df62f912690b3f0ff227f2aadfdaa8448a288ee5270c39fc8f0b05af1c7"
   },
   "dgu": {
-    "version": "0.1.448",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.448.dgu",
-    "size": 14350747,
-    "md5": "b5b0923f395630fa11d72ec6a79afbe4",
-    "sha256": "bc5ae0ef0fdeb880a57caac92e75d0a826c8450ae471f4034deb0d591de02294"
+    "version": "0.1.449",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.449.dgu",
+    "size": 14368395,
+    "md5": "2af341ad6065579229d84df5131276cf",
+    "sha256": "37a9f028edfd29f8c4452779b2cae76cb590449c119891c01223c54dacaaa75a"
   }
 }
