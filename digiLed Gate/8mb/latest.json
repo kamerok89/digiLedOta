@@ -1,32 +1,32 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.462",
+  "version": "0.1.463",
   "hardware": "SEEED_XIAO_ESP32S3_8MB",
   "partition_scheme": "ota_littlefs_8mb",
-  "notes": "Tuya – opisy parametrów radaru",
+  "notes": "Tuya – porównanie poziomów radaru",
   "changes": [
-    "Pod każdym z siedmiu suwaków znajdziesz krótkie objaśnienie jego działania. Opisy są dostępne także dla czytników ekranu."
+    "Pod suwakami wyzwalania i rozpoznawania znajdziesz wskazówki do porównania reakcji przy wejściu i podczas siedzenia bez ruchu."
   ],
   "firmware": {
-    "version": "0.1.462",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.462.bin",
+    "version": "0.1.463",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.463.bin",
     "size": 1827200,
-    "md5": "f306859ff4a9b72405cb0c20349c51fa",
-    "sha256": "36eb582a1089e603f956c5e6c3c40af17fed4024e5340c0449790ac24b90d400"
+    "md5": "2ec1ff13dc5fbec6c1d59a4a1dff6308",
+    "sha256": "cde435b5b7063b4ba262c75f117714f56ebf0ce3299f8f1681040778d1cfa7c0"
   },
   "littlefs": {
-    "version": "0.1.462",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.462.bin",
+    "version": "0.1.463",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.463.bin",
     "size": 4194304,
-    "md5": "5b56b3831746d91d40f97224743339ab",
-    "sha256": "6cee997e611e46279e89b4d02ecf227fda4d4c54fd56f7dd36138af7073a3380"
+    "md5": "dd2edd367dd2bd47eb407109b3a213b4",
+    "sha256": "4916d9bdcb01f4e944be911627bbe5fd7317ca73355b2498131f0413443a4eed"
   },
   "dgu": {
-    "version": "0.1.462",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.462.dgu",
+    "version": "0.1.463",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.463.dgu",
     "size": 6021944,
-    "md5": "f3bf0abb7e65fb2b7dab4638186b5da5",
-    "sha256": "849702cdc2112d869b09955bb5fed00a27ca56efd3bf36038796bb72333783a4"
+    "md5": "48d41dc7708af8562077c0fd426479b6",
+    "sha256": "dd87e14639ec3417d81d2206514b00ad8cc802abf43a5023edb152f72b2a22c6"
   }
 }
