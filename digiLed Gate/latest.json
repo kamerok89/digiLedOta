@@ -1,33 +1,33 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.453",
+  "version": "0.1.454",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_littlefs_16mb",
-  "notes": "Tuya – ostatnie kody użytkownika",
+  "notes": "Tuya – rozwijana lista kodów użytkownika",
   "changes": [
-    "Pole kodu i przycisk OK znajdują się nad listą ostatnich kodów. Kliknięcie wpisu wypełnia pole, a × usuwa wpis.",
-    "Po zaznaczeniu opcji zapamiętania przeglądarka zapisze kod po udanym logowaniu. Historia mieści pięć kodów i podpowiada ostatnio używany."
+    "Pole kodu pokazuje ostatni wpis lub Dodaj. Po rozwinięciu pole nowego kodu i przycisk OK są nad listą. Wybranie kodu otwiera logowanie QR.",
+    "Przy włączonym logowaniu do Gate historia pięciu kodów jest wspólna dla zalogowanych urządzeń. Przy wyłączonym logowaniu pozostaje w przeglądarce."
   ],
   "firmware": {
-    "version": "0.1.453",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.453.bin",
-    "size": 1812480,
-    "md5": "8da35bfd4fe8e692c8e86ee758bd184d",
-    "sha256": "b29da1a6f4134a05d6982f47d5b198cce5979c715bb2f272878e2e861905ecf9"
+    "version": "0.1.454",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.454.bin",
+    "size": 1814240,
+    "md5": "6f565169a11bfcdd5871ef7feb69f9cd",
+    "sha256": "e813c7815ecfbfb6963a5bf84c41431971ab4ff389ade81b9f0e5084be9b9390"
   },
   "littlefs": {
-    "version": "0.1.453",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.453.bin",
+    "version": "0.1.454",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.454.bin",
     "size": 12582912,
-    "md5": "648e5fe99637990a3aa8bbb39732adcb",
-    "sha256": "1d60b6313d405775e0cbe078ea0d5d0cb64c36e604349c796999eb1476542167"
+    "md5": "30034d30b2edd9a054a63a571b025c0d",
+    "sha256": "806913564107f3e48f2810938094641679bc39c7e6c2ac900a04f5f6add3c81c"
   },
   "dgu": {
-    "version": "0.1.453",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.453.dgu",
-    "size": 14395835,
-    "md5": "be25d96a772a2a113b31070df6078e58",
-    "sha256": "5bb35819646b96a1daa4e2105ffda376fbb518bb43866f849f6de4df99f0542c"
+    "version": "0.1.454",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.454.dgu",
+    "size": 14397595,
+    "md5": "d146e38dbfbb4d47fd4697478d0612da",
+    "sha256": "4444702d95f24c7f369814606b310f4ed4ea452f73da57364764eda97c98c5c1"
   }
 }
