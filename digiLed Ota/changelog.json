@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.211",
+      "firmware_version": "2.0.0.211",
+      "filesystem_version": "2.0.0.211",
+      "date": "2026-12-19T07:41:08+00:00",
+      "title": "digiLed Pixel na CH32V003 i aktualizacje przez RS-485",
+      "changes": [
+        "Wykrywanie modułów Pixel CH32V003F4P6 z zegarem 48 MHz oraz rozpoznawanie trybu odzyskiwania.",
+        "Aktualizacja modułów CH32V003 przez RS-485 z kontrolą zgodności pakietu PXU i bootloadera. Zachowano obsługę ATtiny1614.",
+        "Pierwsza instalacja bootloadera na CH32V003 wymaga programatora WCH-LinkE."
+      ]
+    },
+    {
       "version": "2.0.0.210",
       "firmware_version": "2.0.0.210",
       "filesystem_version": "2.0.0.210",
