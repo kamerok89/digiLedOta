@@ -1,32 +1,32 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.463",
+  "version": "0.1.464",
   "hardware": "SEEED_XIAO_ESP32S3_8MB",
   "partition_scheme": "ota_littlefs_8mb",
-  "notes": "Tuya – porównanie poziomów radaru",
+  "notes": "Tuya – automatyczne zapamiętywanie autoryzacji",
   "changes": [
-    "Pod suwakami wyzwalania i rozpoznawania znajdziesz wskazówki do porównania reakcji przy wejściu i podczas siedzenia bez ruchu."
+    "Po udanym logowaniu QR Gate automatycznie zapisuje autoryzację bez dodatkowego pola wyboru. Usunięto komunikat o wyłączonym logowaniu z formularza Tuya. Przy wyłączonym logowaniu zapisane konta są dostępne dla osób z dostępem do panelu."
   ],
   "firmware": {
-    "version": "0.1.463",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.463.bin",
-    "size": 1827200,
-    "md5": "2ec1ff13dc5fbec6c1d59a4a1dff6308",
-    "sha256": "cde435b5b7063b4ba262c75f117714f56ebf0ce3299f8f1681040778d1cfa7c0"
+    "version": "0.1.464",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.464.bin",
+    "size": 1827120,
+    "md5": "0e7589bbe3a49fc84d352964dc64ef97",
+    "sha256": "29089ab9a2313917f57d46ffa52758403ff8e7c9041e7b63747fbd31cb763af2"
   },
   "littlefs": {
-    "version": "0.1.463",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.463.bin",
+    "version": "0.1.464",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.464.bin",
     "size": 4194304,
-    "md5": "dd2edd367dd2bd47eb407109b3a213b4",
-    "sha256": "4916d9bdcb01f4e944be911627bbe5fd7317ca73355b2498131f0413443a4eed"
+    "md5": "b307abf643aba2e43d02ca11d9df698b",
+    "sha256": "3af7066fab22acad8fb323c937a0e3a12b49e984780510d8e71fa5442569f40e"
   },
   "dgu": {
-    "version": "0.1.463",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.463.dgu",
-    "size": 6021944,
-    "md5": "48d41dc7708af8562077c0fd426479b6",
-    "sha256": "dd87e14639ec3417d81d2206514b00ad8cc802abf43a5023edb152f72b2a22c6"
+    "version": "0.1.464",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.464.dgu",
+    "size": 6021864,
+    "md5": "d07049f63a163b5dad4a7d70c35bf198",
+    "sha256": "7ed939c70979d901ed3eec93625b53f2faa063bed2e339a83b457e66689ba48d"
   }
 }
