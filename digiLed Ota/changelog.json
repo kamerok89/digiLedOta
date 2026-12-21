@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "2.0.0.213",
+      "firmware_version": "2.0.0.213",
+      "filesystem_version": "2.0.0.213",
+      "date": "2026-12-21T11:19:43+00:00",
+      "title": "Grenton przez DigiLed RF",
+      "changes": [
+        "Obsługa przełączania scen, tymczasowych efektów RUN, kroku koloru i zmiany efektu z Grentona przez sparowaną bramkę DigiLed RF."
+      ]
+    },
+    {
+      "version": "2.0.0.212",
+      "firmware_version": "2.0.0.212",
+      "filesystem_version": "2.0.0.212",
+      "date": "2026-12-21T10:20:38+00:00",
+      "title": "Neo – właściciel bramki DigiLed RF",
+      "changes": [
+        "Po ponownym zatwierdzeniu pierwszej bramki Neo zapisuje jej rolę właściciela także przy aktywnej ochronie parowania.",
+        "Można przywrócić brakującą rolę jedynej zapisanej bramki bez usuwania powiązania."
+      ]
+    },
+    {
       "version": "2.0.0.211",
       "firmware_version": "2.0.0.211",
       "filesystem_version": "2.0.0.211",
