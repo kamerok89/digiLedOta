@@ -1,35 +1,34 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.480",
+  "version": "0.1.488",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_littlefs_16mb",
-  "notes": "Grenton TF-Bus i GATE HTTP z DigiLed RF",
+  "notes": "Synchronizacja scen DigiLed RF z Grentonem",
   "changes": [
-    "Wspólne adresy modułów RF i HTTP oraz wybór jednego połączenia dla rozpoznanego Neo.",
-    "Wyjścia DigiLed RF i Automatyczny w GATE HTTP, parametr target oraz sterowanie grupowe.",
-    "Rozszerzone sterowanie scenami przez TF-Bus i RGBW. Dla nowych akcji zaktualizuj najpierw Neo do 2.0.0.213.",
-    "Nowy układ integracji, wyszukiwanie modułów i automatyczne przywracanie pracy radia."
+    "Gate pobiera efekt, kolor, jasność, temperaturę i prędkości przez RF. Zaktualizuj najpierw Neo do 2.0.0.217.",
+    "Przy utracie RF bramka korzysta ze skonfigurowanego modułu HTTP. Diagnostyka pokazuje źródło i wiek parametrów sceny.",
+    "Informacja zwrotna dla Grenton TF-Bus i GATE HTTP, generator skryptów i przechowywanie danych scen w PSRAM."
   ],
   "firmware": {
-    "version": "0.1.480",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.480.bin",
-    "size": 1837760,
-    "md5": "7b1e389eb80dcc80584cd158c2687c5f",
-    "sha256": "ed4a65c06f79254e116b3870fad0db664f52fc2858b69732369ddf597f5ea3b9"
+    "version": "0.1.488",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.488.bin",
+    "size": 1864592,
+    "md5": "6000aeb75d3048e9e9b1227cd7b55822",
+    "sha256": "e750b851f6897101fb38c743c9e4bc91138331aa50ada79e3c2d92ce56e08a52"
   },
   "littlefs": {
-    "version": "0.1.480",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.480.bin",
+    "version": "0.1.488",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.488.bin",
     "size": 12582912,
-    "md5": "e609e53ed7680c1921a62f66747824d4",
-    "sha256": "5cf5cec18a6a51762f5cca199a2f90a6433dc256b956a0a0ae11b2e3350477c5"
+    "md5": "b924c40533c703da7f563b0b11ae64fe",
+    "sha256": "77456f23c18a0a7d0b97de7c29bb4663e66cd2e227acd29d264e1271cc33da16"
   },
   "dgu": {
-    "version": "0.1.480",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.480.dgu",
-    "size": 14421115,
-    "md5": "9e7f054dbf07ebac09736e44257985a4",
-    "sha256": "60bc2415b5872ab67bc764d2e2ab372c4d778c084336acf9bafa30af1ae6915b"
+    "version": "0.1.488",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.488.dgu",
+    "size": 14447947,
+    "md5": "2fbe150087d4915039b8fa1ff261aef1",
+    "sha256": "54ccdec2bf3659998ebb3a3443c3d0a93566c458dab1199cdc9d815654ec7b89"
   }
 }
