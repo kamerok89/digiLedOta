@@ -1,6 +1,47 @@
 {
   "releases": [
     {
+      "version": "2.0.0.217",
+      "firmware_version": "2.0.0.217",
+      "filesystem_version": "2.0.0.217",
+      "date": "2026-12-21T19:42:35+00:00",
+      "title": "Parametry scen przez DigiLed RF",
+      "changes": [
+        "Neo zgłasza zmiany efektu, barwy, jasności, bieli i prędkości do Gate przez radio bez Wi-Fi.",
+        "Po przełączeniu na HTTP parametry sceny z Gate zachowują się tak samo jak przez RF, również po restarcie i podczas zmiany jasności bieli."
+      ]
+    },
+    {
+      "version": "2.0.0.216",
+      "firmware_version": "2.0.0.216",
+      "filesystem_version": "2.0.0.216",
+      "date": "2026-12-21T19:34:33+00:00",
+      "title": "Parametry scen przez DigiLed RF",
+      "changes": [
+        "Neo zgłasza zmiany efektu, barwy, jasności, bieli i prędkości do Gate przez radio bez Wi-Fi."
+      ]
+    },
+    {
+      "version": "2.0.0.215",
+      "firmware_version": "2.0.0.215",
+      "filesystem_version": "2.0.0.215",
+      "date": "2026-12-21T19:20:51+00:00",
+      "title": "Sterowanie scenami z Grentona",
+      "changes": [
+        "Po zmianie efektu można zmieniać barwę, temperaturę bieli i prędkości bez ponownego włączania sceny."
+      ]
+    },
+    {
+      "version": "2.0.0.214",
+      "firmware_version": "2.0.0.214",
+      "filesystem_version": "2.0.0.214",
+      "date": "2026-12-21T11:38:59+00:00",
+      "title": "Zapasowa komunikacja HTTP",
+      "changes": [
+        "Neo rozpoznaje polecenia DigiLed RF dostarczone ponownie przez HTTP po utracie potwierdzenia, aby nie wykonywać ich dwukrotnie."
+      ]
+    },
+    {
       "version": "2.0.0.213",
       "firmware_version": "2.0.0.213",
       "filesystem_version": "2.0.0.213",
