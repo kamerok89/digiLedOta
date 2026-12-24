@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.236",
+      "firmware_version": "2.0.0.236",
+      "filesystem_version": "2.0.0.236",
+      "date": "2026-12-24T05:47:56+00:00",
+      "title": "Ponowne parowanie DigiLed RF po usunięciu ostatniej bramki",
+      "changes": [
+        "Gdy ostatnia bramka usuwa powiązanie z poziomu Gate, Neo ponownie udostępnia opcję „Dodaj moduł” bez prośby o dostęp. Pierwsza bramka, która się sparuje, zostaje właścicielem.",
+        "Jeśli w Neo pozostały inne bramki lub dostęp odebrano w panelu Neo, kolejne parowanie nadal wymaga zgody."
+      ]
+    },
+    {
       "version": "2.0.0.235",
       "firmware_version": "2.0.0.235",
       "filesystem_version": "2.0.0.235",
