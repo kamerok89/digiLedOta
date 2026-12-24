@@ -1,33 +1,33 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.510",
+  "version": "0.1.511",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_littlefs_16mb",
-  "notes": "Menu wyboru w DigiLed RF",
+  "notes": "Postęp aktualizacji Neo przez DigiLed RF",
   "changes": [
-    "Listy prędkości RF, zapisanych grup, kierunku sceny i liczby prób mają styl menu Wi-Fi z wyraźnym zaznaczeniem wybranej opcji w obsługiwanych przeglądarkach.",
-    "Większe odstępy ułatwiają wybór dotykiem. Menu dopasowuje się do jasnego i ciemnego motywu."
+    "Karta Neo od wersji 2.0.0.239 pokazuje trwającą aktualizację, dostępny procent postępu i restart zamiast błędnego ostrzeżenia o utracie łączności.",
+    "Gate wstrzymuje sterowanie aktualizowanym modułem. Po 15 sekundach bez informacji o postępie ponownie sprawdza jego dostępność."
   ],
   "firmware": {
-    "version": "0.1.510",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.510.bin",
-    "size": 1924032,
-    "md5": "6a417a5bd1258e1dc47b44ca7eca2bec",
-    "sha256": "a3468077b185c561932bef3bfe16ffc8aff25455a96a51bb0152d65d06ae32ce"
+    "version": "0.1.511",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.511.bin",
+    "size": 1924896,
+    "md5": "87b88c057d57323a0c80368efde8bf90",
+    "sha256": "02e3170ba5f5e6ef0bbc03a14e534f683048bd2f84524e086b2de11f5722d170"
   },
   "littlefs": {
-    "version": "0.1.510",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.510.bin",
+    "version": "0.1.511",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.511.bin",
     "size": 12582912,
-    "md5": "5d4aeeb22f6129dcd40cb1dcd72b724c",
-    "sha256": "7a28b876480031052434718d7e8999c5364c99206218dc285b716b38a05cbeb2"
+    "md5": "8d7d9298f3ea85e780e939a068d9f834",
+    "sha256": "f8b61ee0bf002d446bf027a6b32f2d7ad9046ebb7fb1eec6c8b366a767ead81f"
   },
   "dgu": {
-    "version": "0.1.510",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.510.dgu",
-    "size": 14507387,
-    "md5": "f38f9da7537e25a9304282b552e735e8",
-    "sha256": "9c9e2d9825a3c382ea749381f9dec5b0d60e3ff38c7404425cd4da4d9b4a979c"
+    "version": "0.1.511",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.511.dgu",
+    "size": 14508251,
+    "md5": "acd1895c6f6affeed57e72ff738b5125",
+    "sha256": "b68d914e23ebc7803cb907efbfb9a20d4fc88b58cccac51f3642f130d61062ed"
   }
 }
