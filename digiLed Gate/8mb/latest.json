@@ -1,34 +1,34 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.508",
+  "version": "0.1.509",
   "hardware": "SEEED_XIAO_ESP32S3_8MB",
   "partition_scheme": "ota_littlefs_8mb",
-  "notes": "DigiLed RF DR/2.3 – zasięg, diagnostyka i dobór kanału",
+  "notes": "DigiLed RF – wybór sceny i wnioski z testów",
   "changes": [
-    "W ustawieniach RF możesz dobrać kanał po pomiarze przy Gate oraz wybrać 1 Mb/s lub 250 kb/s. Ustaw identyczne parametry we wszystkich Neo i Gate. Kanały spoza zakresu 2–80 przechodzą na 76.",
-    "Diagnostyka modułu pokazuje potwierdzenia w obu kierunkach, średnią, P95 i maksymalny czas odpowiedzi. Test zasięgu wykonuje 20 odczytów RF bez zmiany światła.",
-    "Panel wyświetla błędy SPI i konfiguracji radia. Automatyczna regulacja cofa zwiększenie mocy, gdy pogarsza się transmisja. Neo 2.0.0.237 otwiera ponowne parowanie na 120 sekund po usunięciu ostatniej bramki."
+    "Wybrana scena ma niebieskie tło i znacznik ✓ także przy wyłączonym świetle. Większe przyciski i odstępy ułatwiają wybór na telefonie.",
+    "Test zasięgu i porównanie RF z HTTP podsumowują skuteczność, czasy odpowiedzi oraz ponowienia. Przerwany test nie wskazuje zwycięzcy.",
+    "Ustawienia prędkości i kanału mają więcej miejsca. Wynik skanowania wyjaśnia, co wykryła bramka i kiedy zmienić kanał w Neo."
   ],
   "firmware": {
-    "version": "0.1.508",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.508.bin",
+    "version": "0.1.509",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/firmware-0.1.509.bin",
     "size": 1924032,
-    "md5": "c50cfbc96417a4faa9f037c55e225f52",
-    "sha256": "6b839714f219b415fe5131bb59b29ad7d7f87df60d6c0af2555019b8ad8773ba"
+    "md5": "b87395ff2ee5244139e9a2cdf9173a6b",
+    "sha256": "e17c294dcbcccdefc61ac818fe2450db100643e316e9a90b9b136b0dce7f54dc"
   },
   "littlefs": {
-    "version": "0.1.508",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.508.bin",
+    "version": "0.1.509",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/littlefs-0.1.509.bin",
     "size": 4194304,
-    "md5": "95cce8327ebcb23d55ed9e877edae292",
-    "sha256": "bc0c5964995dea91647c1b6c50de869a830957cb207d0cbbb00958b0bb9f4932"
+    "md5": "0c3fef24cea83ac6806029a948798c00",
+    "sha256": "f81be0330f5338ca5156b95cb75e5a3b4c5a6820360e2f321c4c9fb32af0ff49"
   },
   "dgu": {
-    "version": "0.1.508",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.508.dgu",
+    "version": "0.1.509",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/8mb/digiLed%20Gate-0.1.509.dgu",
     "size": 6118776,
-    "md5": "768b068888ee030ffec8786a4b020e7d",
-    "sha256": "3b14772f62d7652a0ac6ba7e64f835b96c70739f7b9323565cb588d28fa1ffb9"
+    "md5": "04e42fa8b0392402b10985fcd3b7f6ea",
+    "sha256": "b5ac1302b7300cf8e18b400c8a656f996a3cbff7971ec0729b90dc179d468170"
   }
 }
