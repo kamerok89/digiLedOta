@@ -1,43 +1,44 @@
 {
   "product": "digiled-xiao-esp32s3",
   "channel": "stable",
-  "version": "2.0.0.239",
+  "version": "2.0.0.240",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_4m_config_16mb",
-  "firmware_version": "2.0.0.239",
-  "filesystem_version": "2.0.0.239",
-  "notes": "Postęp aktualizacji Neo w DigiLed RF",
+  "firmware_version": "2.0.0.240",
+  "filesystem_version": "2.0.0.240",
+  "notes": "Zielona identyfikacja scen i powrót z bieli do koloru",
   "changes": [
-    "Podczas kolejnych aktualizacji Neo przesyła sparowanym bramkom przez RF status instalacji, dostępny procent postępu i informację o restarcie."
+    "Po wybraniu Identyfikuj w Gate wszystkie zakresy scen Neo migają na zielono przez 3 sekundy w rytmie diody na płytce. Po identyfikacji wraca bieżący obraz scen.",
+    "Po zmianach temperatury bieli pierwszy ruch suwaka odcienia w DigiLed RF przywraca poprzednie nasycenie. Neo zapamiętuje je oddzielnie dla każdej sceny i ustawień globalnych."
   ],
   "firmware": {
-    "version": "2.0.0.239",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.239.bin",
-    "size": 2165248,
-    "md5": "8283BD283F283A1DD75FE87ECBAD2F25",
-    "sha256": "BAE4A3BA9536AF662D57707543FD7EC5F1DEF932B73A4DA42BD304DD85E0941A"
+    "version": "2.0.0.240",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/firmware-2.0.0.240.bin",
+    "size": 2166304,
+    "md5": "C9FB081F2D9B5B82103860A207989CBF",
+    "sha256": "69D62A9684DBF520436038FE4FDDE98B99458A63D0BCB06434916A685CBDF26C"
   },
   "littlefs": {
-    "version": "2.0.0.239",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.239.bin",
+    "version": "2.0.0.240",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.240.bin",
     "size": 7340032,
-    "md5": "7466859E9FD52736CBD0D3B6CF2B5735",
-    "sha256": "AD751C1B6574D82E342539D62C5B9C00E0874A86C55E1C876D4E88F354393B96"
+    "md5": "A7AB005E2F61CD381608AFD4C913FF4F",
+    "sha256": "4E359B39D3E59234756EF69F66C8AB2F5F681BF0BCD0BFA14E0C7F5E8DEB6E6A"
   },
   "filesystem": {
-    "version": "2.0.0.239",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.239.bin",
+    "version": "2.0.0.240",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/littlefs-2.0.0.240.bin",
     "size": 7340032,
-    "md5": "7466859E9FD52736CBD0D3B6CF2B5735",
-    "sha256": "AD751C1B6574D82E342539D62C5B9C00E0874A86C55E1C876D4E88F354393B96"
+    "md5": "A7AB005E2F61CD381608AFD4C913FF4F",
+    "sha256": "4E359B39D3E59234756EF69F66C8AB2F5F681BF0BCD0BFA14E0C7F5E8DEB6E6A"
   },
   "dgu": {
-    "version": "2.0.0.239",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.239.dgu",
-    "size": 9505737,
-    "md5": "06C128ABB2A23AEFB79F4961E10805BA",
-    "sha256": "7A7C03ED1BD107B633590ECAD4D8E9992B42295F815DD59901E292AEA471060F"
+    "version": "2.0.0.240",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/digiLed-2.0.0.240.dgu",
+    "size": 9506793,
+    "md5": "F7762DB667F5ED8CE21B1128C735009C",
+    "sha256": "32C7EE8689A30B4A6D5D235D3C9E61BE4E0E25BA9F567AD9DB2BC14CFB45F76E"
   },
-  "build_time": "2026-12-24T11:12:00+00:00",
+  "build_time": "2026-12-24T12:06:30+00:00",
   "changelog_url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/main/digiLed%20Ota/changelog.json"
 }

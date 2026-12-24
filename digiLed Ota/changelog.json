@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.240",
+      "firmware_version": "2.0.0.240",
+      "filesystem_version": "2.0.0.240",
+      "date": "2026-12-24T12:06:30+00:00",
+      "title": "Zielona identyfikacja scen i powrót z bieli do koloru",
+      "changes": [
+        "Po wybraniu Identyfikuj w Gate wszystkie zakresy scen Neo migają na zielono przez 3 sekundy w rytmie diody na płytce. Po identyfikacji wraca bieżący obraz scen.",
+        "Po zmianach temperatury bieli pierwszy ruch suwaka odcienia w DigiLed RF przywraca poprzednie nasycenie. Neo zapamiętuje je oddzielnie dla każdej sceny i ustawień globalnych."
+      ]
+    },
+    {
       "version": "2.0.0.239",
       "firmware_version": "2.0.0.239",
       "filesystem_version": "2.0.0.239",
