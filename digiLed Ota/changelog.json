@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "2.0.0.237",
+      "firmware_version": "2.0.0.237",
+      "filesystem_version": "2.0.0.237",
+      "date": "2026-12-24T10:07:51+00:00",
+      "title": "DigiLed RF DR/2.3 – zasięg, diagnostyka i parowanie",
+      "changes": [
+        "Wybierz 1 Mb/s lub 250 kb/s i kanał 2–80. Ustaw tę samą prędkość i kanał na wszystkich urządzeniach. Starsze kanały spoza zakresu przechodzą na 76.",
+        "Panel pokazuje potwierdzenia w obu kierunkach, czasy odpowiedzi i błędy SPI. Automatyczna moc cofa podwyżkę po pogorszeniu wyników.",
+        "Otwarte parowanie trwa 120 sekund. Po usunięciu ostatniej bramki z Gate lub resecie powiązań Neo uruchamia odliczanie. Okno można ponowić w panelu Neo."
+      ]
+    },
+    {
       "version": "2.0.0.236",
       "firmware_version": "2.0.0.236",
       "filesystem_version": "2.0.0.236",
