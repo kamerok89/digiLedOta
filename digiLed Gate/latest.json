@@ -1,33 +1,34 @@
 {
   "product": "digiLed Gate",
   "channel": "stable",
-  "version": "0.1.507",
+  "version": "0.1.508",
   "hardware": "SEEED_XIAO_ESP32S3_16MB",
   "partition_scheme": "ota_littlefs_16mb",
-  "notes": "DigiLed RF – karty wyników i dodawanie wielu modułów",
+  "notes": "DigiLed RF DR/2.3 – zasięg, diagnostyka i dobór kanału",
   "changes": [
-    "Wykryte moduły mają karty z nazwą, stanem dostępu, identyfikatorem i wersją firmware. Karty sparowanych urządzeń pokazują sygnał pod nazwą i identyfikator pod statusem.",
-    "Zaznacz moduły i wybierz „Dodaj”. Menu obok przycisku pozwala dodać wszystkie lub zaznaczone moduły oraz zaznaczyć lub odznaczyć całą listę. Gate paruje moduły po kolei i pokazuje postęp."
+    "W ustawieniach RF możesz dobrać kanał po pomiarze przy Gate oraz wybrać 1 Mb/s lub 250 kb/s. Ustaw identyczne parametry we wszystkich Neo i Gate. Kanały spoza zakresu 2–80 przechodzą na 76.",
+    "Diagnostyka modułu pokazuje potwierdzenia w obu kierunkach, średnią, P95 i maksymalny czas odpowiedzi. Test zasięgu wykonuje 20 odczytów RF bez zmiany światła.",
+    "Panel wyświetla błędy SPI i konfiguracji radia. Automatyczna regulacja cofa zwiększenie mocy, gdy pogarsza się transmisja. Neo 2.0.0.237 otwiera ponowne parowanie na 120 sekund po usunięciu ostatniej bramki."
   ],
   "firmware": {
-    "version": "0.1.507",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.507.bin",
-    "size": 1918208,
-    "md5": "b63187f09288bcac3e968a793c168046",
-    "sha256": "ccd02f556d2b38c43c78d5764fdc74a37945cc6f6367945646142fb6540be9af"
+    "version": "0.1.508",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/firmware-0.1.508.bin",
+    "size": 1924032,
+    "md5": "6d8a414e0ba1a8aca81068bce62eba23",
+    "sha256": "3b81c0ab42b9eb43545235b01497f0dbf5ba65f4704818f5ef886ef33aed1ed2"
   },
   "littlefs": {
-    "version": "0.1.507",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.507.bin",
+    "version": "0.1.508",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/littlefs-0.1.508.bin",
     "size": 12582912,
-    "md5": "3c5ded0fa9d6c51d213c3abe0584d0b5",
-    "sha256": "9e13ad1f4daa7d4ba6bb82172cbdcae2248f20754745c0ff8a1c332b87b4e404"
+    "md5": "ef05830945c525ec14cc49e73149eb95",
+    "sha256": "23a1196337b808165eadcda92ddc5c86fa74d7411de66058d77797844d0f45c0"
   },
   "dgu": {
-    "version": "0.1.507",
-    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.507.dgu",
-    "size": 14501563,
-    "md5": "d30cec4a4d91b5a5f09da9053162c3de",
-    "sha256": "fde6416545db4d436c76ec7de4856735bc631aeb61d1ad90e91c6032f0768573"
+    "version": "0.1.508",
+    "url": "https://raw.githubusercontent.com/kamerok89/digiLedOta/refs/heads/main/digiLed%20Gate/digiLed%20Gate-0.1.508.dgu",
+    "size": 14507387,
+    "md5": "3999c022dd6974e684a61b41e994e343",
+    "sha256": "c04fe232646598c5207e24596bcc645a375dd2d648ab3bba2ad85ba59b5bdce3"
   }
 }
