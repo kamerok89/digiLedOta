@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "2.0.0.239",
+      "firmware_version": "2.0.0.239",
+      "filesystem_version": "2.0.0.239",
+      "date": "2026-12-24T11:12:00+00:00",
+      "title": "Postęp aktualizacji Neo w DigiLed RF",
+      "changes": [
+        "Podczas kolejnych aktualizacji Neo przesyła sparowanym bramkom przez RF status instalacji, dostępny procent postępu i informację o restarcie."
+      ]
+    },
+    {
       "version": "2.0.0.238",
       "firmware_version": "2.0.0.238",
       "filesystem_version": "2.0.0.238",
