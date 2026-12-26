@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "2.0.0.241",
+      "firmware_version": "2.0.0.241",
+      "filesystem_version": "2.0.0.241",
+      "date": "2026-12-26T13:54:56+00:00",
+      "title": "Wyłączanie magistrali RS485",
+      "changes": [
+        "W zakładce Magistrala opcja Wyłączony zatrzymuje komunikację RS485 i ukrywa panele TF-Bus, Modbus RTU oraz Digi-Bus. Modbus TCP działa niezależnie.",
+        "Nowe konfiguracje mają domyślnie zaznaczony tryb Wyłączony. Zapisany wcześniej wybór magistrali pozostaje bez zmian."
+      ]
+    },
+    {
       "version": "2.0.0.240",
       "firmware_version": "2.0.0.240",
       "filesystem_version": "2.0.0.240",
